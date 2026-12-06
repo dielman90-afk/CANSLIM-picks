@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-04",
-  "run": 152,
+  "updated": "2026-12-06",
+  "run": 153,
   "market_signal": "ROT",
-  "market_summary": "ROT: Nasdaq erholt sich nur leicht (+0,34%) nach Huang-Anhoerung, bleibt rund 10% unter Hoch in der Korrektur -- kein Follow-Through-Day.",
-  "picks_summary": "0 Picks, 8 Watchlist-Titel -- BIIB +18,7% auf Lupus-Erfolg, REGN bestaetigt Ausbruch, Visa (V) neu statt ANET.",
-  "market_note": "Lauf 152 (Freitag, 04.12.2026) folgt auf den schwachen Erholungsversuch vom 03.12.: Nach dem Rueckschlag vom 02.12. (Nasdaq -0,45% auf 24.689,01, Rotation aus Tech) legte der Markt am 03.12. nur moderat zu -- Dow 51.156,87 (-0,20%), S&P 500 7.405,98 (+0,06%), Nasdaq Composite 24.773,02 (+0,34%). Haupttreiber war die Senats-Anhoerung von Nvidia-CEO Jensen Huang zu KI-Chip-Exportregeln (Halbleiter-Sektor +3,9%), dazu eine Cybersecurity-Rallye nach einer NSA-Warnung zur Post-Quanten-Verschluesselung; Megacaps (Meta, Microsoft, Amazon) und Kryptowerte blieben schwach (Bitcoin rund -12%). FAZIT: Der Nasdaq bleibt mit rund 10,2% Abstand zum Hoch vom 06.10. (27.599,79) in der Korrektur -- der schwache Erholungsversuch (+0,34%) reicht nicht als Follow-Through-Day, eine offizielle IBD-Bestaetigung eines Aufwaertstrends liegt weiterhin nicht vor. Die Marktampel bleibt deshalb ROT, Neukaeufe bleiben ausgesetzt. DATENHINWEIS: Alle Einzelkurse in diesem Lauf stammen vom Schlusskurs des 03.12.2026 und sind vor jedem Trade zwingend gegen Live-Kurse zu pruefen.",
-  "picks_note": "0 Picks, da Marktampel ROT weiterhin jeden Neukauf ausschliesst. WATCHLIST-UPDATE: Pool mit 8 Titeln neu zusammengestellt. GROSSE UEBERRASCHUNG: Biogen (BIIB) sprang am 03.12. nach gemischten Phase-3-Daten zu Litifilimab um +18,7% auf ein neues 52-Wochen-Hoch von 309,22 USD (Erfolg bei Hautlupus/CLE, aber Fehlschlag in den systemischen Lupus-Studien TOPAZ-1/2) -- staerkster Tagesausbruch im Pool, nach dem Sprung aber kurzfristig ueberhitzt. Regeneron (REGN) bestaetigte seinen Ausbruch: Schlusskurs 1.001,37 USD am 03.12. erstmals ueber dem alten Pivot 999,49 USD. NEU AUFGENOMMEN: Visa (V) -- Pivot-Abstand seit dem Scouting vom 23.11. von rund 9% auf 2,7% verengt, starke FY26-Zahlen (Umsatz +15% auf 45,9 Mrd USD, EPS 13,27 USD, Rueckkaeufe/Dividenden 25,6 Mrd USD im Jahr). ENTFERNT: Arista Networks (ANET) nach mehreren Laeufen als durchgaengig schwaechstes Setup im Pool (zuletzt 7,5% Abstand) zugunsten des engeren und frischeren Visa-Setups. SCOUTING OHNE AUFNAHME: Coca-Cola (Wachstum fuer CANSLIM-Massstab zu moderat), Carlisle Companies (nachlassende Margen, zurueckgenommene Wachstumsguidance), Vertex Pharmaceuticals (EPS-Verfehlung, schrumpfende CF-Kernsparte), Broadcom (weiterhin zu weit vom Hoch) -- siehe filtered_out. EARNINGS-WARNUNG: Costco berichtet am 10.12. (innerhalb der 14-Tage-Sperrfrist) -- auch bei GRUEN-Ampel waere vor dem Bericht kein Kauf zulaessig.",
+  "market_summary": "ROT: Nasdaq stuerzt am 04.12. um 2,37% (OpenAI-Umsatzwarnung, Nvidia -8%) -- Korrektur vertieft sich auf rund 12,4% vom Hoch, kein FTD.",
+  "picks_summary": "0 Picks, 7 Watchlist-Titel -- BIIB und VCEL als ueberdehnt/schwach entfernt, Amgen (AMGN) nach 52-Wochen-Hoch neu.",
+  "market_note": "Lauf 153 (Sonntag, 06.12.2026, Wochenend-Fortschreibung -- letzter Handelstag Freitag 04.12.) folgt auf einen scharfen Rueckschlag: Nach der nur moderaten Erholung vom 03.12. (Dow 51.156,87 -0,20%, S&P 500 7.405,98 +0,06%, Nasdaq 24.773,02 +0,34%) kippte die Stimmung am 04.12. drastisch -- Dow 50.760,79 (-0,77%, -396 Punkte), S&P 500 7.297,07 (-1,47%), Nasdaq Composite 24.186,78 (-2,37%). Ausloeser: ein WSJ-Bericht, wonach die annualisierten OpenAI-Umsaetze rund 20% unter der internen Prognose liegen, loeste einen breiten KI-/Chip-Ausverkauf aus -- Nvidia brach um rund 8% ein (zusaetzlich eine Verzoegerung bei einer Einreichung als Belastung genannt). FAZIT: Der Nasdaq liegt nach dem 04.12. rund 12,4% unter dem Hoch vom 06.10. (27.599,79) -- die Korrektur hat sich damit vertieft statt sich aufzuloesen. Ein fruehrer, ohnehin schwacher FTD-Kandidat vom 11.11. gilt laut Marktkommentaren wegen duenner Marktbreite (126 neue Hochs gegen 180 neue Tiefs) als verfallen; seit dem 04.12. beginnt die Attempted-Rally-Zaehlung faktisch neu. Die Marktampel bleibt deshalb klar ROT, Neukaeufe bleiben ausgesetzt. DATENHINWEIS: Fuer mehrere Watchlist-Titel (REGN, V, LLY, ABBV, AMGN) liegt keine zuverlaessig bestaetigte Schlusskursangabe nach dem 02./03.12. vor -- alle Einzelkurse in diesem Lauf sind vor jedem Trade zwingend gegen Live-Kurse zu pruefen.",
+  "picks_note": "0 Picks, da Marktampel ROT weiterhin jeden Neukauf ausschliesst -- durch den Ausverkauf vom 04.12. zusaetzlich bekraeftigt. WATCHLIST-UPDATE: Pool auf 7 Titel verkleinert, strengere Filterung schwacher/ueberdehnter Setups. ENTFERNT: Biogen (BIIB) nach dem Ein-Tages-Sprung +18,7% (03.12.) als ueberdehnt eingestuft -- Kurs bereits deutlich ueber jedem sauberen Pivot, Nachkauf-Jagd widerspricht der CANSLIM-Regel, nicht hinterherzulaufen; bei Konsolidierung/Pullback erneut pruefen. Vericel (VCEL) ebenfalls entfernt -- widerspruechliche Quellen zeigen fuer die juengsten Handelstage einen deutlich schwaecheren Verlauf als im letzten Lauf angenommen (ein Tagesverlust von rund -7,1% wird berichtet), das Setup gilt damit als fragiler/gescheiterter Ausbruchsversuch statt als saubere Pivot-Naehe. NEU AUFGENOMMEN: Amgen (AMGN) nach bestaetigtem 52-Wochen-Hoch 482,40 USD am 02.12. (Q3-Beat: Umsatz +8%, non-GAAP-EPS +14%, Guidance angehoben) -- aktueller Kurs nach dem 02.12. nicht zuverlaessig bestaetigt, vor jedem Trade pruefen. Costco (COST) am engsten am Pivot (nur noch rund 1,7% Abstand trotz der Marktschwaeche), aber Bericht am 10.12. faellt in die 14-Tage-Sperrfrist. Eli Lilly (LLY): 'Innovation Day' findet bereits morgen (07.12.) statt -- erhoehtes Ereignisrisiko, keine Aktion vor dem Event. SCOUTING OHNE AUFNAHME: Progressive (PGR, rund 4,9% unter dem Hoch, aber aktuelle Wachstumsrate fuer den CANSLIM-Massstab nicht verifizierbar), AppLovin (APP, widerspruechliche/veraltete Kursangaben ohne verlaesslichen aktuellen Stand) -- siehe filtered_out.",
   "picks": [],
   "watchlist": [
     {
-      "ticker": "BIIB",
-      "company": "Biogen Inc.",
-      "sector": "Biotechnologie / Pharma (Neurologie, Alzheimer, Spinraza, Immunologie-Pipeline)",
-      "price": 308.25,
+      "ticker": "AMGN",
+      "company": "Amgen Inc.",
+      "sector": "Biopharma / Immunologie, Knochengesundheit, Onkologie (Repatha, Tezspire, Prolia, Enbrel)",
+      "price": 482.40,
       "pattern": "ausgebrochen",
-      "chart_pattern": "Explosive Kurslücke +18,7% am 03.12. auf 308,25 USD, intraday neues 52-Wochen-Hoch 309,22 USD.",
-      "status": "KUERZLICH AUSGEBROCHEN -- +18,7% am 03.12. auf Litifilimab-Erfolg bei Hautlupus, Schluss 308,25 USD nur 0,31% unter dem neuen Hoch 309,22 USD.",
-      "setup": "Q3 2026 (28.10.): Non-GAAP-EPS 2,62 vs. 1,98 USD Konsens, Umsatz +11% auf 2,80 Mrd USD. Am 03.12. Phase-3-Erfolg fuer Litifilimab bei kutaner Lupus (AMETHYST), aber verfehlte Hauptziele in den systemischen Lupus-Studien TOPAZ-1/2. Kurs sprang von 259,67 auf 308,25 USD (+18,7%), Tageshoch 309,22 USD -- neues 52-Wochen-Hoch.",
-      "buy_trigger": "Setup bereits ausgebrochen; wegen des extremen Tagesgewinns und kurzfristig ueberhitzter Indikatoren (RSI rund 78, Kurs schon ueber dem Analysten-Konsensziel 245,63 USD) nicht hinterherjagen -- Nachkauf erst bei Konsolidierung/Pullback mit haltendem Volumen.",
-      "pct_from_ath": 0.31,
-      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. Staerkster Tagesausbruch im Pool, aber nach +18,7% kurzfristig ueberhitzt (RSI rund 78) und Kurs bereits ueber dem Analysten-Konsensziel -- auf Konsolidierung warten statt hinterherjagen. Mixed-Ergebnis: CLE-Erfolg, aber TOPAZ-1/2 (SLE) verfehlt.",
+      "chart_pattern": "Neues 52-Wochen-Hoch 482,40 USD am 02.12. (+3,4%), Teil einer breiten Gesundheits-Hochgruppe im S&P 500.",
+      "status": "KUERZLICH AUSGEBROCHEN -- neues 52-Wochen-Hoch 482,40 USD am 02.12.; aktueller Kurs danach nicht zuverlaessig bestaetigt, vor jedem Trade Live-Kurs pruefen.",
+      "setup": "Q3 2026 (03.11.): Umsatz +8% auf 10,4 Mrd USD (Konsens 9,95 Mrd), GAAP-EPS 7,08 USD (+19%), non-GAAP-EPS 6,45 USD (+14%, Konsens 5,74 USD) -- deutlicher Beat. FY26-non-GAAP-Guidance auf 22,90-23,70 USD angehoben. Am 02.12. neues 52-Wochen-Hoch 482,40 USD, Teil einer breiten, von Gesundheitstiteln angefuehrten Hochgruppe im S&P 500. Repatha +37%, Tezspire +43%, Prolia -45% (Biosimilar-Erosion als Gegenwind). Aktueller Kurs nach dem 02.12. widerspruechlich (Live-Quotes zwischen 469 und 478 USD gesehen) und nicht zuverlaessig bestaetigt.",
+      "buy_trigger": "Setup bereits an/ueber dem Pivot 482,40 USD; Einstieg erst nach Bestaetigung des aktuellen Kurses und bei Volumenbestaetigung ueber dem Hoch, Stop unter dem Pivot bzw. der letzten Basis.",
+      "pct_from_ath": 0.0,
+      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. NEU AUFGENOMMEN nach bestaetigtem 52-Wochen-Hoch am 02.12. (Q3-Beat, Guidance angehoben). DATENHINWEIS: aktueller Kurs nach dem 02.12. nicht zuverlaessig bestaetigt -- vor jedem Trade Live-Kurs pruefen. Prolia-Erosion (-45%) als Gegenwind im Blick behalten.",
       "canslim": {
-        "C": "Q3-Non-GAAP-EPS 2,62 vs. 1,98 USD erwartet, Umsatz +11% auf 2,80 Mrd USD.",
-        "A": "FY26-Guidance-Unterkante auf 12,20 USD angehoben, Wachstumsportfolio +49%.",
-        "N": "Litifilimab-Erfolg bei Hautlupus treibt Kurs +18,7% auf neues Hoch 309,22 USD.",
+        "C": "Q3-Umsatz +8% auf 10,4 Mrd USD (Konsens 9,95 Mrd), non-GAAP-EPS 6,45 USD (+14%) -- Beat.",
+        "A": "FY26-non-GAAP-Guidance auf 22,90-23,70 USD angehoben, Wachstumsportfolio beschleunigt.",
+        "N": "Neues 52-Wochen-Hoch 482,40 USD am 02.12. -- Ausbruch auf Schlussbasis vollzogen.",
         "S": "SCHWACH -- aktuelles Rueckkaufvolumen nicht verifizierbar.",
-        "L": "Fuehrender Neuro-Biotech-Titel, jetzt auch mit Hautlupus-Durchbruch im Portfolio.",
-        "I": "TEILWEISE -- riesiges Handelsvolumen, Kurs aber schon ueber dem Analysten-Konsensziel.",
-        "M": "NICHT ERFUELLT -- ROT, offizieller Follow-Through-Day weiterhin nicht bestaetigt."
+        "L": "Repatha (+37%) und Tezspire (+43%) treiben das Wachstum, Prolia (-45%) bremst.",
+        "I": "Teil einer breiten S&P-500-Hochgruppe am 02.12., angefuehrt von Gesundheitstiteln.",
+        "M": "NICHT ERFUELLT -- ROT, Korrektur vertieft sich (Nasdaq -2,37% am 04.12.), kein FTD."
       }
     },
     {
@@ -36,12 +36,12 @@
       "sector": "Biotechnologie / Pharma (Dupixent, Eylea/Eylea HD, Libtayo, Sanofi-Kollaboration)",
       "price": 1001.37,
       "pattern": "ausgebrochen",
-      "chart_pattern": "Schlusskurs 03.12. (1.001,37 USD) erstmals ueber dem alten Hoch 999,49 USD -- Ausbruch auf Schlussbasis bestaetigt.",
+      "chart_pattern": "Schlusskurs 03.12. (1.001,37 USD) erstmals ueber dem alten Hoch 999,49 USD -- Ausbruch auf Schlussbasis bestaetigt, Kurs danach nicht erneut bestaetigt.",
       "status": "KUERZLICH AUSGEBROCHEN -- Schlusskurs 1.001,37 USD am 03.12. erstmals ueber dem alten Pivot 999,49 USD, nur 1,2% unter dem Allzeithoch 1.013,73 USD vom 02.12.",
-      "setup": "Q3 2026 (30.10.): Umsatz +36% auf 5,1 Mrd USD (Konsens 4,56 Mrd), non-GAAP-EPS 20,07 USD (+70%, Konsens 16,19 USD). Nach dem Intraday-Ausbruch am 02.12. (1.013,73 USD) nun am 03.12. mit Schlusskurs 1.001,37 USD erstmals ueber dem alten Pivot 999,49 USD -- Ausbruch auf Schlussbasis bestaetigt.",
+      "setup": "Q3 2026 (30.10.): Umsatz +36% auf 5,1 Mrd USD (Konsens 4,56 Mrd), non-GAAP-EPS 20,07 USD (+70%, Konsens 16,19 USD). Schlusskurs-Ausbruch am 03.12. ueber dem alten Pivot 999,49 USD bestaetigt; danach keine zuverlaessig bestaetigte Kursangabe mehr gefunden.",
       "buy_trigger": "Ausbruch auf Schlussbasis bestaetigt (03.12.); Einstieg bei Volumenbestaetigung, Stop unter dem Pivot 999,49 USD bzw. unter dem Tief der Konsolidierung.",
       "pct_from_ath": 1.22,
-      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. Staerkstes bestaetigtes Setup im Pool -- Schlusskurs-Ausbruch am 03.12. ueber 999,49 USD. Naechster Bericht voraussichtlich Ende Januar/Anfang Februar 2027 (Termin noch nicht offiziell bestaetigt).",
+      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. Staerkstes bestaetigtes Setup im Pool -- Schlusskurs-Ausbruch am 03.12. ueber 999,49 USD. DATENHINWEIS: Kurs nach dem 03.12. nicht erneut bestaetigt, vor jedem Trade Live-Kurs pruefen. Naechster Bericht voraussichtlich Ende Januar/Anfang Februar 2027 (Termin noch nicht offiziell bestaetigt).",
       "canslim": {
         "C": "Q3-Umsatz +36% auf 5,1 Mrd USD, non-GAAP-EPS 20,07 USD (+70% YoY).",
         "A": "FY26-Guidance nach dem Beat angehoben, Dupixent-Kollaborationsertrag +68%.",
@@ -49,52 +49,30 @@
         "S": "TEILWEISE -- Eylea-Originalumsatz ruecklaeufig durch Umstellung auf Eylea HD, Gesamtbild positiv.",
         "L": "Fuehrender Biotech-Titel, staerkstes bestaetigtes Setup im Pool.",
         "I": "Mehrere Kurszielanhebungen nach dem Q3-Beat (BofA 1.104, Barclays 1.075 USD).",
-        "M": "NICHT ERFUELLT -- ROT, offizieller Follow-Through-Day weiterhin nicht bestaetigt."
-      }
-    },
-    {
-      "ticker": "VCEL",
-      "company": "Vericel Corporation",
-      "sector": "Biotechnologie / Regenerative Medizin (Zellbasierte Gewebeprodukte: MACI, Epicel, NexoBrid)",
-      "price": 61.68,
-      "pattern": "am_pivot",
-      "chart_pattern": "Neues Intraday-Hoch 62,49 USD am 03.12., Ruecksetzer auf Tagestief 59,77 USD, Schluss 61,68 USD.",
-      "status": "DIREKT AM BREAKOUT-PUNKT -- Intraday-Ausbruch auf neues Hoch 62,49 USD am 03.12., Schluss 61,68 USD (1,3% darunter) nach Ruecksetzer vom Tageshoch.",
-      "setup": "Q3 2026 (05.11.): Umsatz 85,37 Mio USD (+26% YoY, Konsens 77,95 Mio), EPS 0,27 USD vs. 0,06 USD Konsens -- deutlicher Beat. Am 03.12. Intraday-Ausbruch auf neues Hoch 62,49 USD, aber Ruecksetzer bis 59,77 USD, Schluss 61,68 USD -- Ausbruch auf Schlussbasis noch nicht bestaetigt.",
-      "buy_trigger": "Kauf erst bei bestaetigtem Schlusskurs ueber 62,49 USD mit Volumen (Intraday-Ausbruch vom 03.12. noch nicht bestaetigt); Stop unter dem Tief der Konsolidierung.",
-      "pct_from_ath": 1.3,
-      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. Setup im oberen Bereich des Pools -- Intraday-Ausbruch am 03.12., Ruecksetzer vom Tageshoch zeigt aber noch fehlende Bestaetigung. Kein naher Quartalsbericht bekannt.",
-      "canslim": {
-        "C": "Q3-Umsatz +26% auf 85,37 Mio USD, EPS 0,27 vs. 0,06 USD Konsens -- deutlicher Beat.",
-        "A": "Zweites starkes Quartal in Folge, Q2 2026 bereits +22% Umsatzwachstum.",
-        "N": "Intraday-Ausbruch auf neues Hoch 62,49 USD am 03.12., Ruecksetzer auf Schlusskurs 61,68 USD.",
-        "S": "SCHWACH -- aktuelles Rueckkaufvolumen nicht verifizierbar.",
-        "L": "Fuehrender Nischenanbieter bei zellbasierten Gewebeersatzprodukten.",
-        "I": "Mehrfache Kurszielanhebungen seit Q3 (Stephens 68, H.C. Wainwright 75 USD).",
-        "M": "NICHT ERFUELLT -- ROT, offizieller Follow-Through-Day weiterhin nicht bestaetigt."
+        "M": "NICHT ERFUELLT -- ROT, Korrektur vertieft sich (Nasdaq -2,37% am 04.12.), kein FTD."
       }
     },
     {
       "ticker": "COST",
       "company": "Costco Wholesale Corporation",
       "sector": "Konsum / Mitgliedschafts-Einzelhandel (Grosshandelsclubs, E-Commerce)",
-      "price": 1095.26,
+      "price": 1105.04,
       "pattern": "kurz_vor_pivot",
-      "chart_pattern": "Rund 2,5% unter dem 52-Wochen-Hoch 1.123,67 USD (Stand 03.12.), leicht verbessert zum Vortag.",
-      "status": "KURZ VOR DEM AUSBRUCH -- rund 2,5% unter dem 52-Wochen-Hoch 1.123,67 USD (Stand 03.12.).",
-      "setup": "Q4 FY26 (24.09.): EPS 6,60 USD adj. (+12,4%), Gesamtumsatz 95,72 Mrd USD (+11,1%), Vergleichsumsatz +9,4% (digital +19,5%). Kurs 1.095,26 USD (03.12.), 2,5% unter dem Hoch 1.123,67 USD -- defensiver Qualitaetswert haelt sich stabil.",
-      "buy_trigger": "Kauf bei Ausbruch ueber 1.123,67 USD mit Volumen; Stop unter dem Tief der letzten Basis.",
-      "pct_from_ath": 2.53,
+      "chart_pattern": "Erholung von 1.074,89 USD (02.12.) auf 1.105,04 USD (04.12., +0,89%) -- Abstand zum Hoch trotz breiter Marktschwaeche verengt.",
+      "status": "KURZ VOR DEM AUSBRUCH -- rund 1,7% unter dem 52-Wochen-Hoch 1.123,67 USD (Stand 04.12.), Abstand seit 03.12. deutlich verengt.",
+      "setup": "Q4 FY26 (24.09.): EPS 6,60 USD adj. (+12,4%), Gesamtumsatz 95,72 Mrd USD (+11,1%), Vergleichsumsatz +9,4% (digital +19,5%). Kurs 1.105,04 USD (04.12.), nur noch 1,7% unter dem Hoch 1.123,67 USD -- Abstand verengte sich trotz der breiten Marktschwaeche vom 04.12. (Nasdaq -2,37%). Naechster Bericht (Q1 FY27) am 10.12. -- faellt in die 14-Tage-Sperrfrist.",
+      "buy_trigger": "Kauf bei Ausbruch ueber 1.123,67 USD mit Volumen; Stop unter dem Tief der letzten Basis. Vor dem Bericht am 10.12. ohnehin kein Kauf zulaessig (Sperrfrist).",
+      "pct_from_ath": 1.66,
       "earnings_date": "2026-12-10",
-      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. ZUSAETZLICH EARNINGS-RISIKO: Bericht am 10.12. faellt in die 14-Tage-Sperrfrist -- auch bei GRUEN-Ampel waere vor dem Bericht kein Kauf zulaessig.",
+      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. ZUSAETZLICH EARNINGS-RISIKO: Bericht am 10.12. faellt in die 14-Tage-Sperrfrist -- auch bei GRUEN-Ampel waere vor dem Bericht kein Kauf zulaessig. Setup trotz der Marktschwaeche vom 04.12. enger geworden (1,7% statt zuvor 2,5%).",
       "canslim": {
         "C": "Q4-EPS 6,60 USD adj. (+12,4% YoY), Vergleichsumsatz +9,4% (digital +19,5%).",
         "A": "FY26-Gesamtumsatz 297,2 Mrd USD (+10,1%), zehntes Jahr zweistelliges Wachstum.",
-        "N": "Rund 2,5% unter dem 52-Wochen-Hoch 1.123,67 USD (Stand 03.12.).",
+        "N": "Rund 1,7% unter dem 52-Wochen-Hoch 1.123,67 USD (Stand 04.12.) -- trotz Marktschwaeche verengt.",
         "S": "Laufendes Rueckkaufprogramm, geringe Volatilitaet dank Mitgliedschaftsmodell.",
         "L": "Fuehrender Mitgliedschafts-Haendler, haelt sich stabiler als der Gesamtmarkt.",
         "I": "Breite institutionelle Basis, defensiver Qualitaetswert mit stabilen Zufluessen.",
-        "M": "NICHT ERFUELLT -- ROT, offizieller Follow-Through-Day weiterhin nicht bestaetigt."
+        "M": "NICHT ERFUELLT -- ROT, Korrektur vertieft sich (Nasdaq -2,37% am 04.12.), kein FTD."
       }
     },
     {
@@ -103,42 +81,42 @@
       "sector": "Finanzdienstleistungen / Zahlungsnetzwerke (Visa-Netzwerk, Kartenprozessierung)",
       "price": 430.33,
       "pattern": "kurz_vor_pivot",
-      "chart_pattern": "Rund 2,7% unter dem 52-Wochen-Hoch 442,23 USD (Stand 03.12.) -- deutlich enger als beim Scouting vom 23.11. (damals rund 9%).",
-      "status": "KURZ VOR DEM AUSBRUCH -- rund 2,7% unter dem 52-Wochen-Hoch 442,23 USD (Stand 03.12.).",
-      "setup": "FY26 Q4 (27.10.): Nettoumsatz 12,1 Mrd USD (+13%), non-GAAP-EPS 3,48 USD (+17%, GAAP 3,19 USD +22%). FY26 gesamt: Umsatz 45,9 Mrd USD (+15%), non-GAAP-EPS 13,27 USD. Kurs 430,33 USD (03.12.), nur noch 2,7% unter dem Hoch 442,23 USD -- deutlich naeher am Pivot als beim letzten Scouting (23.11., rund 9%).",
+      "chart_pattern": "Rund 2,7% unter dem 52-Wochen-Hoch 442,23 USD (Stand 03.12.) -- Kurs danach nicht erneut bestaetigt.",
+      "status": "KURZ VOR DEM AUSBRUCH -- rund 2,7% unter dem 52-Wochen-Hoch 442,23 USD (Stand 03.12., Kurs danach nicht bestaetigt).",
+      "setup": "FY26 Q4 (27.10.): Nettoumsatz 12,1 Mrd USD (+13%), non-GAAP-EPS 3,48 USD (+17%, GAAP 3,19 USD +22%). FY26 gesamt: Umsatz 45,9 Mrd USD (+15%), non-GAAP-EPS 13,27 USD. Kurs 430,33 USD (03.12.), 2,7% unter dem Hoch 442,23 USD -- danach keine zuverlaessig bestaetigte Kursangabe gefunden.",
       "buy_trigger": "Kauf bei Ausbruch ueber 442,23 USD mit Volumen; Stop unter dem Tief der aktuellen Konsolidierung.",
       "pct_from_ath": 2.69,
-      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. NEU AUFGENOMMEN: Setup seit dem Scouting vom 23.11. deutlich enger geworden (damals rund 9%, jetzt 2,7%). Naechster Bericht voraussichtlich Ende Januar 2027 (Termin noch nicht offiziell bestaetigt).",
+      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. DATENHINWEIS: Kurs nach dem 03.12. nicht erneut bestaetigt, vor jedem Trade Live-Kurs pruefen. Naechster Bericht voraussichtlich Ende Januar 2027 (Termin noch nicht offiziell bestaetigt).",
       "canslim": {
         "C": "Q4-Nettoumsatz +13% auf 12,1 Mrd USD, non-GAAP-EPS 3,48 USD (+17%).",
         "A": "FY26-Umsatz +15% auf 45,9 Mrd USD, FY27-Guidance: EPS-Wachstum niedrig zweistellig.",
-        "N": "Rund 2,7% unter dem 52-Wochen-Hoch 442,23 USD, Setup deutlich enger als im November.",
+        "N": "Rund 2,7% unter dem 52-Wochen-Hoch 442,23 USD (Stand 03.12.).",
         "S": "Rueckkaeufe und Dividenden von 25,6 Mrd USD im Gesamtjahr, 24,4 Mrd USD Rahmen verbleibend.",
         "L": "Fuehrendes globales Zahlungsnetzwerk, dominante Marktstellung im Kartengeschaeft.",
         "I": "Breite institutionelle Basis, konstante zweistellige Gewinnsteigerung stuetzt Nachfrage.",
-        "M": "NICHT ERFUELLT -- ROT, offizieller Follow-Through-Day weiterhin nicht bestaetigt."
+        "M": "NICHT ERFUELLT -- ROT, Korrektur vertieft sich (Nasdaq -2,37% am 04.12.), kein FTD."
       }
     },
     {
       "ticker": "AAPL",
       "company": "Apple Inc.",
       "sector": "Technologie / Consumer Hardware und Services (iPhone, Mac, Services)",
-      "price": 346.85,
+      "price": 345.15,
       "pattern": "kurz_vor_pivot",
-      "chart_pattern": "Rund 3,9% unter dem 52-Wochen-Hoch 360,83 USD (Stand 03.12.), leichter Ruecksetzer zum Vortag.",
-      "status": "KURZ VOR DEM AUSBRUCH -- rund 3,9% unter dem 52-Wochen-Hoch 360,83 USD (Stand 03.12.).",
-      "setup": "Q4 FY26 (02.11.): Rekordumsatz 114,5 Mrd USD (+12%), EPS 2,10 USD (+14%). iPhone-Umsatz +17% auf 57,6 Mrd USD, Services-Rekord 31,6 Mrd USD. Guidance Dezemberquartal +7 bis +10%. Kurs 346,85 USD (03.12.), 3,9% unter dem Hoch 360,83 USD -- leichter Ruecksetzer im Zuge der Megacap-Schwaeche vom 03.12.",
+      "chart_pattern": "Rund 4,3% unter dem 52-Wochen-Hoch 360,83 USD (Stand 04.12.), leichter Ruecksetzer im Zuge des breiten Markteinbruchs.",
+      "status": "KURZ VOR DEM AUSBRUCH -- rund 4,3% unter dem 52-Wochen-Hoch 360,83 USD (Stand 04.12.).",
+      "setup": "Q4 FY26 (02.11.): Rekordumsatz 114,5 Mrd USD (+12%), EPS 2,10 USD (+14%). iPhone-Umsatz +17% auf 57,6 Mrd USD, Services-Rekord 31,6 Mrd USD. Guidance Dezemberquartal +7 bis +10%. Kurs 345,15 USD (04.12.), 4,3% unter dem Hoch 360,83 USD -- leichter Ruecksetzer im Zuge des breiten KI-/Chip-Ausverkaufs vom 04.12. (Nasdaq -2,37%).",
       "buy_trigger": "Kauf bei Ausbruch ueber 360,83 USD mit Volumen; Stop unter dem Tief der aktuellen Konsolidierung.",
-      "pct_from_ath": 3.87,
-      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. Naechster Bericht voraussichtlich Ende Januar 2027 (Termin noch nicht offiziell bestaetigt). Kurs vom 03.12., vor jedem Trade gegen Live-Kurs pruefen.",
+      "pct_from_ath": 4.35,
+      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. Naechster Bericht voraussichtlich Ende Januar 2027 (Termin noch nicht offiziell bestaetigt). Kurs vom 04.12., vor jedem Trade gegen Live-Kurs pruefen.",
       "canslim": {
         "C": "Q4-EPS 2,10 USD (+14%), Rekordumsatz 114,5 Mrd USD (+12%).",
         "A": "Guidance Dezemberquartal +7 bis +10% -- laut CFO staerkstes Quartal der Firmengeschichte.",
-        "N": "Rund 3,9% unter dem 52-Wochen-Hoch 360,83 USD (Stand 03.12.), leichter Ruecksetzer.",
+        "N": "Rund 4,3% unter dem 52-Wochen-Hoch 360,83 USD (Stand 04.12.), leichter Ruecksetzer.",
         "S": "Laufendes Milliarden-Rueckkaufprogramm, groesste Marktkapitalisierung im Pool.",
         "L": "Fuehrender Hardware-/Oekosystem-Titel, Services-Segment auf Allzeithoch.",
         "I": "iPhone-Rekordumsatz und Services-Rekord stuetzen breite institutionelle Nachfrage.",
-        "M": "NICHT ERFUELLT -- ROT, offizieller Follow-Through-Day weiterhin nicht bestaetigt."
+        "M": "NICHT ERFUELLT -- ROT, Korrektur vertieft sich (Nasdaq -2,37% am 04.12.), kein FTD."
       }
     },
     {
@@ -147,20 +125,20 @@
       "sector": "Pharma / Diabetes und Adipositas (Mounjaro, Zepbound, Orforglipron)",
       "price": 1390.95,
       "pattern": "kurz_vor_pivot",
-      "chart_pattern": "Rund 5,7% unter dem 52-Wochen-Hoch 1.475,25 USD (Stand 03.12.), leichter Ruecksetzer zum Vortag.",
-      "status": "KURZ VOR DEM AUSBRUCH -- rund 5,7% unter dem 52-Wochen-Hoch 1.475,25 USD (Stand 03.12.).",
-      "setup": "Q3 2026 (29.10.): Umsatz +39% auf 24,4 Mrd USD, non-GAAP-EPS 7,48 USD (+7%, belastet durch 4,57 USD IPR&D-Sonderaufwand). Mounjaro + Zepbound zusammen ueber 16 Mrd USD. FY26-Umsatzguidance auf 91-92 Mrd USD angehoben. Kurs 1.390,95 USD (03.12.), 5,7% unter dem Hoch 1.475,25 USD. Investor-Event 'Innovation Day' am 07.12. in 3 Tagen.",
-      "buy_trigger": "Kauf bei Ausbruch ueber 1.475,25 USD mit Volumen; Stop unter dem Tief der letzten Basis.",
+      "chart_pattern": "Rund 5,7% unter dem 52-Wochen-Hoch 1.475,25 USD (Stand 03.12.) -- 'Innovation Day' findet morgen (07.12.) statt.",
+      "status": "KURZ VOR DEM AUSBRUCH -- rund 5,7% unter dem 52-Wochen-Hoch 1.475,25 USD (Stand 03.12.), Investor-Event bereits morgen.",
+      "setup": "Q3 2026 (29.10.): Umsatz +39% auf 24,4 Mrd USD, non-GAAP-EPS 7,48 USD (+7%, belastet durch 4,57 USD IPR&D-Sonderaufwand). Mounjaro + Zepbound zusammen ueber 16 Mrd USD. FY26-Umsatzguidance auf 91-92 Mrd USD angehoben. Kurs 1.390,95 USD (03.12.), 5,7% unter dem Hoch 1.475,25 USD. Investor-Event 'Innovation Day' findet morgen, 07.12., statt -- bestaetigt noch bevorstehend.",
+      "buy_trigger": "Kauf bei Ausbruch ueber 1.475,25 USD mit Volumen; Stop unter dem Tief der letzten Basis. Vor dem Investor-Event am 07.12. keine Positionierung -- erhoehte Volatilitaet moeglich.",
       "pct_from_ath": 5.71,
-      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. Investor-Event 'Innovation Day' am 07.12. kann Volatilitaet bringen; naechster Quartalsbericht erst Anfang Februar 2027 (Termin noch nicht offiziell bestaetigt).",
+      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. Investor-Event 'Innovation Day' morgen (07.12.) kann erhebliche Volatilitaet bringen -- keine Aktion vor dem Event; naechster Quartalsbericht erst Anfang Februar 2027 (Termin noch nicht offiziell bestaetigt).",
       "canslim": {
         "C": "Q3-Umsatz +39% auf 24,4 Mrd USD, non-GAAP-EPS 7,48 USD (+7%, durch IPR&D-Aufwand verzerrt).",
         "A": "FY26-Umsatzguidance auf 91-92 Mrd USD angehoben (vorher 85-87 Mrd USD).",
-        "N": "Rund 5,7% unter dem 52-Wochen-Hoch 1.475,25 USD (Stand 03.12.).",
+        "N": "Rund 5,7% unter dem 52-Wochen-Hoch 1.475,25 USD (Stand 03.12.), Investor-Event morgen.",
         "S": "TEILWEISE -- aktuelle Rueckkaufzahlen nicht verifizierbar.",
         "L": "Mounjaro und Zepbound treiben weiterhin die GLP-1-Fuehrung.",
         "I": "Mehrere Kurszielanhebungen nach dem Q3-Beat (u. a. Morgan Stanley, Scotiabank).",
-        "M": "NICHT ERFUELLT -- ROT, offizieller Follow-Through-Day weiterhin nicht bestaetigt."
+        "M": "NICHT ERFUELLT -- ROT, Korrektur vertieft sich (Nasdaq -2,37% am 04.12.), kein FTD."
       }
     },
     {
@@ -169,33 +147,33 @@
       "sector": "Biopharma / Immunologie und Neuroscience (Skyrizi, Rinvoq)",
       "price": 285.60,
       "pattern": "kurz_vor_pivot",
-      "chart_pattern": "Rund 5,7% unter dem 52-Wochen-Hoch 302,98 USD (Stand 03.12.), nahezu unveraendert zum Vortag.",
+      "chart_pattern": "Rund 5,7% unter dem 52-Wochen-Hoch 302,98 USD (Stand 03.12.), am 02.12. nahezu unveraendert bei 286,20 USD.",
       "status": "KURZ VOR DEM AUSBRUCH -- rund 5,7% unter dem 52-Wochen-Hoch 302,98 USD (Stand 03.12.).",
-      "setup": "Q3 2026 (30.10.): Nettoumsatz 17,4 Mrd USD (+10,3%), adj. EPS 3,82 USD. Skyrizi +22,7% auf 5,78 Mrd USD, Rinvoq +23,9% auf 2,71 Mrd USD. FY26-EPS-Guidance auf 13,95-13,99 USD angehoben. Kurs 285,60 USD (03.12.), 5,7% unter dem Hoch 302,98 USD.",
+      "setup": "Q3 2026 (30.10.): Nettoumsatz 17,4 Mrd USD (+10,3%), adj. EPS 3,82 USD. Skyrizi +22,7% auf 5,78 Mrd USD, Rinvoq +23,9% auf 2,71 Mrd USD. FY26-EPS-Guidance auf 13,95-13,99 USD angehoben. Kurs 285,60 USD (03.12.), 5,7% unter dem Hoch 302,98 USD -- am 02.12. nahezu unveraendert bei 286,20 USD, danach keine neue Bestaetigung.",
       "buy_trigger": "Kauf bei Ausbruch ueber 302,98 USD mit Volumen; Stop unter dem Tief der Konsolidierung.",
       "pct_from_ath": 5.74,
-      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. Naechster Bericht (Q4) voraussichtlich Anfang Februar 2027, Termin noch nicht offiziell bestaetigt.",
+      "reason": "KEIN NEUKAUF: Marktampel ROT, FTD weiterhin unbestaetigt. DATENHINWEIS: Kurs nach dem 03.12. nicht erneut bestaetigt, vor jedem Trade Live-Kurs pruefen. Naechster Bericht (Q4) voraussichtlich Anfang Februar 2027, Termin noch nicht offiziell bestaetigt.",
       "canslim": {
         "C": "Q3-Nettoumsatz +10,3% auf 17,4 Mrd USD, adj. EPS 3,82 USD.",
         "A": "FY26-EPS-Guidance auf 13,95-13,99 USD angehoben, Immunologie-Ausblick auf 34,9 Mrd USD erhoeht.",
-        "N": "Rund 5,7% unter dem 52-Wochen-Hoch 302,98 USD (Stand 03.12.).",
+        "N": "Rund 5,7% unter dem 52-Wochen-Hoch 302,98 USD (Stand 03.12.), am 02.12. nahezu unveraendert.",
         "S": "Laufende Dividendenerhoehung (+5,2% ab Februar 2027), solide Bilanzdisziplin.",
         "L": "Skyrizi (+22,7%) und Rinvoq (+23,9%) treiben weiterhin das Wachstum.",
         "I": "FDA-Zulassung fuer Skyrizi SC bei Morbus Crohn, mehrere Analysten-Updates nach dem Q3-Beat.",
-        "M": "NICHT ERFUELLT -- ROT, offizieller Follow-Through-Day weiterhin nicht bestaetigt."
+        "M": "NICHT ERFUELLT -- ROT, Korrektur vertieft sich (Nasdaq -2,37% am 04.12.), kein FTD."
       }
     }
   ],
   "filtered_out": [
-    "COCA-COLA (KO): Q3-Beat (organisches Umsatzplus +7%, non-GAAP-EPS +11% auf 0,91 USD), Kurs nur noch 5,7% unter dem 52-Wochen-Hoch 100,56 USD (Stand 03.12.) -- Pivot-Abstand jetzt eng, aber Wachstumsrate fuer den CANSLIM-Massstab (Ziel: deutlich zweistelliges EPS-Wachstum) weiterhin zu moderat, eher defensiver Qualitaetswert als fuehrender Wachstumstitel -- nicht aufgenommen.",
-    "CARLISLE COMPANIES (CSL): Kurs nur noch 2,9% unter dem 52-Wochen-Hoch 432,91 USD (Stand 03.12.), aber Q3-Margen um rund 210 Basispunkte geschrumpft und die zuvor erwartete zweistellige EPS-Wachstumsrate fuer 2026 wurde im Call nicht erneut bestaetigt -- Wachstumsdynamik laesst nach, nicht aufgenommen.",
-    "VERTEX PHARMACEUTICALS (VRTX): Pivot-Abstand auf rund 6,8% verengt (Stand 03.12.), aber Q3-Non-GAAP-EPS 4,76 USD verfehlte den Konsens (4,92 USD) und die CF-Kernsparte (Trikafta/Kaftrio) schrumpfte -8,2% -- C-Kriterium weiterhin zu schwach, nicht aufgenommen.",
-    "BROADCOM (AVGO): trotz Chip-Rallye am 03.12. (+1,1%) weiterhin rund 30,5% unter dem 52-Wochen-Hoch 495,00 USD -- zu weit vom Pivot entfernt.",
-    "ARISTA NETWORKS (ANET): aus dem Watchlist-Pool entfernt -- trotz Verbesserung auf 7,5% Abstand zum Hoch (vorher 8,5%) seit mehreren Laeufen durchgaengig das schwaechste Setup im Pool und am staerksten von der Tech-Rotation betroffen; macht Platz fuer das engere und frischere Visa-Setup. Bei erneuter Verbesserung in kuenftigen Laeufen wieder pruefen.",
-    "PDD HOLDINGS, DANAHER (DHR), DELL TECHNOLOGIES (DELL): aus Lauf 151 weiterhin ohne aktuelles Nahe-Pivot-Setup bzw. zu weit vom Hoch entfernt, in diesem Lauf nicht erneut geprueft.",
-    "MU (Micron), CRWD (CrowdStrike), FTNT (Fortinet), HPE (Hewlett Packard Enterprise), NOC (Northrop Grumman), SNOW (Snowflake), CLS (Celestica), BE (Bloom Energy), SLDE (Slide Insurance): aus Lauf 150 mit 10,0-51,4% Abstand vom jeweiligen 52-Wochen-Hoch zu weit vom Pivot entfernt, in diesem Lauf nicht erneut geprueft.",
-    "NVIDIA (NVDA), ALPHABET (GOOGL): aus frueheren Laeufen weiterhin ohne verifizierbares Nahe-Pivot-Setup, in diesem Lauf nicht neu geprueft.",
+    "BIOGEN (BIIB): nach dem Ein-Tages-Sprung +18,7% am 03.12. auf das 52-Wochen-Hoch 309,22 USD als ueberdehnt eingestuft -- aus dem Pool genommen, bei Konsolidierung/Pullback erneut pruefen.",
+    "VERICEL (VCEL): widerspruechliche Quellen zeigen fuer die juengsten Handelstage einen deutlich schwaecheren Verlauf (ein Tagesverlust von rund -7,1% wird berichtet) als im letzten Lauf angenommen -- Ausbruchsversuch gilt als fragil/gescheitert, aus dem Pool genommen.",
+    "PROGRESSIVE (PGR): Kurs 229,16 USD (04.12.), rund 4,9% unter dem 52-Wochen-Hoch -- Pivot-Naehe vorhanden, aber aktuelle Wachstumsrate fuer den CANSLIM-Massstab nicht verifizierbar (nur veraltete 2024/2025-Daten gefunden), nicht aufgenommen.",
+    "APPLOVIN (APP): widerspruechliche Kursangaben ueber mehrere Jahre (165 bis 745 USD je nach Quelle), kein verlaesslicher aktueller Stand zum 52-Wochen-Hoch ermittelbar -- nicht aufgenommen.",
+    "CHENIERE ENERGY (LNG), HEWLETT PACKARD ENTERPRISE (HPE), CROWDSTRIKE (CRWD), PALO ALTO NETWORKS (PANW): Oktober-Daten zu neuen Hochs sind 5-6 Wochen alt und zeigen teils bereits ueberdehnte Staende (LNG rund 11,7% ueber dem alten Hoch) -- in diesem Lauf nicht neu geprueft.",
+    "COCA-COLA (KO), CARLISLE COMPANIES (CSL), VERTEX PHARMACEUTICALS (VRTX), BROADCOM (AVGO): aus Lauf 152 weiterhin ausgeschlossen (Wachstum zu moderat / nachlassende Margen / EPS-Verfehlung / zu weit vom Hoch), in diesem Lauf nicht erneut geprueft.",
+    "ARISTA NETWORKS (ANET), PDD HOLDINGS, DANAHER (DHR), DELL TECHNOLOGIES (DELL): aus frueheren Laeufen weiterhin ohne aktuelles Nahe-Pivot-Setup, nicht erneut geprueft.",
+    "MU (Micron), FTNT (Fortinet), NOC (Northrop Grumman), SNOW (Snowflake), CLS (Celestica), BE (Bloom Energy), SLDE (Slide Insurance), NVIDIA (NVDA), ALPHABET (GOOGL): aus frueheren Laeufen weiterhin zu weit vom Pivot bzw. ohne verifizierbares Setup, in diesem Lauf nicht erneut geprueft.",
     "Lange Liste aus frueheren Laeufen (CHE, ACN, LMT, SHOP, LULU, XOM, CVX, ISRG, SCCO, HWM, DT, IOT, AMD, DUOL, SMCI, IDXX, TEM, INTC, META, AMZN, LH, HAS, MAR, NDAQ, XYZ, MSFT u. a.) bleibt ausgeschlossen (Sperrfrist-, Sektor-, Momentum- oder Datenrisiko aus Vorlaeufen, in diesem Lauf nicht erneut geprueft).",
-    "METHODIK-HINWEIS LAUF 152 (04.12.2026): Der Nasdaq erholte sich am 03.12. nur leicht (+0,34% auf 24.773,02) nach der Senats-Anhoerung von Nvidia-CEO Jensen Huang (Halbleiter +3,9%, Cybersecurity-Rallye nach NSA-Warnung zu Post-Quanten-Verschluesselung), bleibt aber mit rund 10,2% Abstand vom Hoch (27.599,79, 06.10.) in der Korrektur. Dow (-0,20% auf 51.156,87) und S&P 500 (+0,06% auf 7.405,98) nahezu unveraendert. FAZIT: Der schwache Erholungsversuch reicht nicht fuer einen Follow-Through-Day -- keine offizielle IBD-Bestaetigung eines Aufwaertstrends, Marktampel bleibt ROT. GROSSE UEBERRASCHUNG: Biogen (BIIB) sprang nach gemischten Phase-3-Daten zu Litifilimab (Erfolg bei Hautlupus/CLE, aber Fehlschlag in den systemischen Lupus-Studien TOPAZ-1/2) um +18,7% auf ein neues 52-Wochen-Hoch. Regeneron (REGN) bestaetigte seinen Ausbruch mit Schlusskurs 1.001,37 USD erstmals ueber dem alten Pivot 999,49 USD. NEU AUFGENOMMEN: Visa (V) -- Pivot-Abstand seit dem Scouting vom 23.11. von rund 9% auf 2,7% verengt, starke FY26-Zahlen (Umsatz +15%, EPS 13,27 USD). ENTFERNT: Arista Networks (ANET) als durchgaengig schwaechstes Setup im Pool. SCOUTING OHNE AUFNAHME: Coca-Cola (KO, Wachstum zu moderat), Carlisle Companies (CSL, nachlassende Margen/Guidance), Vertex Pharmaceuticals (VRTX, EPS-Verfehlung), Broadcom (AVGO, weiterhin zu weit vom Hoch). 0 Picks (Marktampel ROT), 8 Watchlist-Titel."
+    "METHODIK-HINWEIS LAUF 153 (06.12.2026, Wochenend-Fortschreibung, letzter Handelstag 04.12.): Nach der leichten Erholung vom 03.12. (+0,34%) kippte der Markt am 04.12. drastisch -- Nasdaq -2,37% auf 24.186,78, S&P 500 -1,47%, Dow -0,77%, ausgeloest durch einen WSJ-Bericht zu schwaecheren OpenAI-Umsaetzen und einen daraus folgenden KI-/Chip-Ausverkauf (Nvidia -8%). FAZIT: Die Korrektur vertieft sich auf rund 12,4% Abstand vom Nasdaq-Hoch (27.599,79, 06.10.) -- kein Follow-Through-Day, ein fruehrer schwacher FTD-Kandidat vom 11.11. gilt wegen duenner Marktbreite als verfallen. Marktampel bleibt klar ROT. ENTFERNT: Biogen (BIIB, ueberdehnt nach +18,7%-Sprung), Vericel (VCEL, widerspruechliche/schwaechere Kursdaten als zuletzt angenommen). NEU AUFGENOMMEN: Amgen (AMGN) nach bestaetigtem 52-Wochen-Hoch am 02.12. (Q3-Beat, Guidance angehoben). SCOUTING OHNE AUFNAHME: Progressive (PGR, Wachstum nicht verifizierbar), AppLovin (APP, keine verlaesslichen aktuellen Kursdaten). DATENHINWEIS: Fuer REGN, V, LLY, ABBV und AMGN liegt keine zuverlaessig bestaetigte Kursangabe nach dem 02./03.12. vor -- vor jedem Trade zwingend Live-Kurse pruefen. 0 Picks (Marktampel ROT), 7 Watchlist-Titel."
   ]
 }
