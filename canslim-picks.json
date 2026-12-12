@@ -1,35 +1,13 @@
 {
-  "updated": "2026-12-11",
-  "run": 158,
+  "updated": "2026-12-12",
+  "run": 159,
   "market_signal": "ROT",
-  "market_summary": "ROT: S&P 500 und Nasdaq fallen rund 3% (Fed-Hike, heisse Inflation, KI-Capex-Sorgen), kein Follow-Through-Day.",
-  "picks_summary": "0 Picks, 6 Watchlist-Titel -- ABBV mit staerkster relativer Staerke, LLY/AAPL mit den weitesten Abstaenden zum Pivot.",
-  "market_note": "Lauf 158 (Freitag, 11.12.2026): Der Markt bleibt in einer bestaetigten Korrektur, die sich am 10.12. weiter verschaerft hat. Der S&P 500 fiel um rund 2,9% auf 7.046,57 Punkte, der Nasdaq Composite um rund 3,0% auf 23.334,34 Punkte -- nach dem hawkishen Fed-Zinsschritt vom 09.12. (25 Bp auf 4,00-4,25%, Dot-Plot weiter nach oben revidiert) kamen am 10.12. eine heisse November-Inflation (3,7% YoY) und neue KI-Capex-Sorgen (Berichte ueber eine gestoppte Rechenzentrumserweiterung von Nscale) hinzu. Der VIX sprang zweistellig an. FAZIT: Beide Indizes notieren klar unter 50- und 200-Tage-Linie, der Nasdaq liegt gut 15% unter seinem Hoch vom 06.10. (27.599,79) -- kein Follow-Through-Day in Sicht, fruehere Erholungsversuche sind wiederholt gescheitert. Die Marktampel bleibt ROT, Neukaeufe bleiben ausgesetzt. DATENHINWEIS: Die 09./10.12.-Schlusskurse der Hauptindizes stuetzen sich auf eine Quelle mit interner Konsistenzpruefung (prozentuale Bewegungen passen zur Vortagesbasis), aber ohne vollstaendige Zweitquellen-Bestaetigung -- im naechsten Lauf erneut gegen eine Primaerquelle pruefen.",
-  "picks_note": "0 Picks, da Marktampel ROT weiterhin jeden Neukauf ausschliesst. Der breite Ausverkauf vom 09./10.12. hat praktisch jeden Titel im Pool weiter von seinem Hoch entfernt; die Watchlist wurde deshalb auf die sechs Titel mit der staerksten relativen Staerke und den saubersten Setups verkleinert. ABBV zeigt als einziger Titel einen Kursgewinn (+0,51%) am Ausverkaufstag 10.12. und damit die staerkste relative Staerke im Pool; REGN und AMGN bleiben nach frischen Allzeithochs in ruhigen Ruecksetzern. AAPL fiel mit -3,08% staerker als die Vergleichsgruppe -- Vorsicht vor Verlust der relativen Fuehrung. LLY ist technisch der schwaechste der sechs Titel (7,14% unter Hoch), aber mit den juengsten und staerksten institutionellen Kaufsignalen im gesamten Pool (JPMorgan, Guggenheim, UBS Kurszielanhebungen innerhalb der letzten zwei Wochen). MSI ENTFERNT: Fundamental weiterhin stark (Rekord-Backlog, angehobene Guidance), aber der Kurs faellt seit dem Ausbruch vom 27.11. kontinuierlich weiter (-5,20% vom Hoch) ohne neue Basisbildung -- wird erst bei einer sauberen neuen Basis wieder aufgenommen. BOX ENTFERNT: Nach Q3-Beat am 01.12. inzwischen 8,06% unter dem Hoch und damit ausserhalb des Screening-Fensters; die bereits zuvor markierte Schwaeche (Umsatzwachstum nur 11%, unter dem 25%-Zielwert) bleibt ungeloest. SCOUTING OHNE AUFNAHME: PANW (nach neuem ATH am 08.12. drei Tage in Folge gefallen, zu bruechig), DXCM (15,7% unter Hoch, zu weit entfernt), VRSN (6,37% unter Hoch, aber ohne erkennbaren Katalysator und weiter fallend), CB (Chartdistanz passend, aber Underwriting-Qualitaet verschlechtert sich), DGX (drei Quartale Beat in Folge, aber explizite 2027-Gegenwinde und Umsatzwachstum unter Zielwert), COST (FQ1-Zahlen vom 10.12. mit verhaltener bis negativer Kursreaktion auf erhoehtem Volumen -- 'Sell the News', EPS-Zahlen nicht zweitquellenfest), SMMT (weiterhin keine verlaesslichen aktuellen Kursdaten, zudem ohnehin zu parabolisch), CDW und SN/ROIV (weiterhin keine ausreichend verifizierten Daten) -- alle nicht aufgenommen, siehe filtered_out.",
+  "market_summary": "ROT: Erholungsversuch am 11.12. (S&P +0,28%, Nasdaq +1,09%), aber kein Follow-Through-Day -- Death Cross (50<200-Tage) bestaetigt.",
+  "picks_summary": "0 Picks, 6 Watchlist-Titel unveraendert -- AMGN/REGN/LLY am engsten am Pivot, V/ABBV/AAPL mit mehr Abstand.",
+  "market_note": "Lauf 159 (Samstag, 12.12.2026, Datenbasis Handelsschluss Freitag 11.12.): Nach dem Rout vom 09./10.12. (Fed-Hike auf 4,00-4,25% am 09.12., heisse November-Inflation 3,7% YoY und AI-Capex-Sorgen am 10.12.) zeigte der Markt am 11.12. einen ersten Erholungsversuch: S&P 500 +0,28% auf 7.066,17 Punkte, Nasdaq Composite +1,09% auf 23.587,96 Punkte, getragen von einer Chip-Erholung (Broadcom nach starkem Q4-Beat und angehobener FY27-AI-Umsatzguidance zeitweise rund +9%). FAZIT: Das ist nach O'Neil-Zaehlung fruehestens Tag 1 eines neuen Erholungsversuchs -- ein echter Follow-Through-Day (Index +1,5% oder mehr auf steigendem Volumen, typischerweise ab Tag 4) fehlt weiterhin. Zusaetzlich hat die 50-Tage-Linie die 200-Tage-Linie erstmals seit Juli 2025 nach unten gekreuzt (Death Cross), die Marktbreite blieb bis 09.12. negativ (deutlich mehr neue Tiefs als Hochs, mehr Verlierer als Gewinner). Die Marktampel bleibt ROT, Neukaeufe bleiben ausgesetzt. DATENHINWEIS: Fuer einzelne Aktien aus dem Pool liegen keine neuen Kursdaten nach dem 10.12. vor (12.12. ist ein Samstag) -- alle Einzelwerte-Angaben stammen unveraendert vom Handelsschluss 10.12. aus Lauf 158, im naechsten Handelstags-Lauf aktualisieren.",
+  "picks_note": "0 Picks, da Marktampel weiterhin ROT jeden Neukauf ausschliesst. Die Watchlist bleibt unveraendert zu Lauf 158, da seit dem 10.12. keine neuen Einzelwerte-Kursdaten vorliegen (Wochenende). AMGN, REGN und LLY bleiben mit rund 1,5-3,5% Abstand am engsten an ihrem Pivot/Hoch, V und ABBV mit rund 2,6-4,5% etwas weiter entfernt, AAPL mit 5,38% am weitesten. AVGO ENTFERNT/NICHT AUFGENOMMEN: Trotz starkem Q4-Beat (EPS 3,91 USD, Umsatz 35,4 Mrd USD +97%, FY27-AI-Umsatzguidance auf 125 Mrd USD angehoben) ist der Chart ein emotionaler V-Rebound nach Einbruch (-8% am 04.12., dann +9% am 10./11.12.) ohne saubere Basis -- kein valider Einstiegspunkt, erneut pruefen sobald eine Basis entsteht. ANET SCOUTING OHNE AUFNAHME: Vielversprechendes Setup (rund 4,7% unter Hoch Mitte November nach starkem Q3-Beat), aber keine verifizierbaren Kursdaten fuer Dezember -- erneut pruefen. SCOUTING OHNE AUFNAHME (zu weit/gebrochen): NVDA (Bilanzkontroll-Sorgen, rund -46% vom Hoch), AXON (rund -55 bis -65% vom Hoch, klarer Abwaertstrend), PLTR (noch Erholung nach Korrektur, ca. 17% unter ATH), PANW (ueberdehnt nach +150% YTD und neuem ATH am 03.12.), JPM (Abwaertstrend, ca. 13,6% unter Hoch). MA, COIN, APP, MRVL, GEV, GE, HWM, CEG, VRT, ISRG, ORCL, CRWD: keine ausreichend aktuellen/verifizierten Kursdaten gefunden -- nicht aufgenommen.",
   "picks": [],
   "watchlist": [
-    {
-      "ticker": "V",
-      "company": "Visa Inc.",
-      "sector": "Finanzdienstleistungen / Zahlungsnetzwerke (Visa-Netzwerk, Kartenprozessierung)",
-      "price": 430.51,
-      "pattern": "kurz_vor_pivot",
-      "chart_pattern": "Schlusskurs 430,51 USD (10.12., -2,09%), rund 2,65% unter dem Pivot/Hoch 442,23 USD (05.11.).",
-      "status": "KURZ VOR DEM AUSBRUCH -- rund 2,65% unter dem Pivot 442,23 USD (05.11.), nach breitem Marktausverkauf etwas weiter entfernt als zuletzt.",
-      "setup": "FQ4 FY26 (27.10.): non-GAAP-EPS 3,48 USD (+17%, Beat), Nettoumsatz 12,1 Mrd USD (+13%, Beat). Schlusskurs 430,51 USD (10.12.), 2,65% unter dem Hoch 442,23 USD.",
-      "buy_trigger": "Kauf bei Ausbruch ueber 442,23 USD mit Volumen mind. 20% ueber dem 50-Tage-Schnitt; Stop unter dem Tief der aktuellen Konsolidierung.",
-      "pct_from_ath": 2.65,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Weiterhin solides Setup, aber durch den breiten Ausverkauf etwas weiter vom Pivot entfernt als im Vorlauf.",
-      "canslim": {
-        "C": "FQ4-EPS 3,48 USD (+17%, Beat), Nettoumsatz 12,1 Mrd USD (+13%, Beat).",
-        "A": "FY26-EPS 13,27 USD (+16%); FY27-Guidance weiter zweistellig.",
-        "N": "Value-Added-Services-Umsatz +31% auf 4 Mrd USD -- neuer Wachstumstreiber.",
-        "S": "Neues 20-Mrd-USD-Rueckkaufprogramm, 4,9 Mrd USD allein in FQ3.",
-        "L": "Dominantes Zahlungsnetzwerk, Marktfuehrerschaft vor Mastercard.",
-        "I": "Analysten-Konsens Buy, Kursziele 416-422 USD ueber aktuellem Kurs.",
-        "M": "NICHT ERFUELLT -- ROT, S&P 500/Nasdaq fallen rund 3% nach Fed-Hike, kein Follow-Through-Day."
-      }
-    },
     {
       "ticker": "AMGN",
       "company": "Amgen Inc.",
@@ -37,19 +15,19 @@
       "price": 471.67,
       "pattern": "ausgebrochen",
       "chart_pattern": "Allzeithoch 488,53 USD (04.12.); Schlusskurs 471,67 USD (10.12., -2,13%), 3,45% darunter in ruhigem Ruecksetzer.",
-      "status": "KUERZLICH AUSGEBROCHEN -- ruhiger Ruecksetzer, 3,45% unter dem Allzeithoch 488,53 USD (04.12.).",
+      "status": "KUERZLICH AUSGEBROCHEN -- ruhiger Ruecksetzer, 3,45% unter dem Allzeithoch 488,53 USD (04.12.), engstes Setup im Pool.",
       "setup": "Q3 2026: non-GAAP-EPS 6,45 USD (+14%, Beat), Umsatz 10,4 Mrd USD (+8%, Beat); FY26-Guidance auf 22,90-23,70 USD angehoben. Schlusskurs 471,67 USD (10.12.).",
       "buy_trigger": "Kauf bei erneutem Ausbruch ueber 488,53 USD mit Volumen; Stop unter dem Tief des Ruecksetzers.",
       "pct_from_ath": 3.45,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Frisches Allzeithoch, ruhiger Ruecksetzer nach dem Ausbruch, frisches Analysten-Upgrade.",
+      "reason": "KEIN NEUKAUF: Marktampel ROT trotz Erholungsversuch 11.12. ohne Follow-Through-Day. Engstes, qualitativ bestes Setup im Pool.",
       "canslim": {
         "C": "Q3-non-GAAP-EPS 6,45 USD (+14%, Beat), Umsatz 10,4 Mrd USD (+8%, Beat).",
         "A": "FY26-Guidance erneut angehoben auf 22,90-23,70 USD.",
         "N": "Tezspire +43%, Imdelltra +128% gleichen Prolia-Erosion (-45%) aus.",
-        "S": "SCHWACH -- aktuelle Rueckkaufdaten diesmal nicht verifizierbar.",
+        "S": "SCHWACH -- aktuelle Rueckkaufdaten nicht verifizierbar.",
         "L": "Fuehrender Grossbiotech-Titel neben REGN/LLY.",
         "I": "Wells Fargo stufte am 02.12. auf Overweight hoch, Kursziel 550 USD.",
-        "M": "NICHT ERFUELLT -- ROT, S&P 500/Nasdaq fallen rund 3% nach Fed-Hike, kein Follow-Through-Day."
+        "M": "NICHT ERFUELLT -- ROT, Erholungsversuch 11.12. ohne Follow-Through-Day, Death Cross bestaetigt."
       }
     },
     {
@@ -63,7 +41,7 @@
       "setup": "Q3 2026 (30.10.): non-GAAP-EPS 20,07 USD (+70%, klarer Beat), Umsatz +36% auf 5,1 Mrd USD (Beat). Neues Hoch 1.068,00 USD am 09.12., Schlusskurs 1.035,60 USD (10.12.).",
       "buy_trigger": "Kauf bei erneutem Ausbruch ueber 1.068,00 USD mit Volumen; Stop unter dem alten Pivot 999,49 USD.",
       "pct_from_ath": 3.03,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Staerkstes bestaetigtes Setup im Pool, nur frischer Ruecksetzer nach neuem Hoch.",
+      "reason": "KEIN NEUKAUF: Marktampel ROT trotz Erholungsversuch 11.12. ohne Follow-Through-Day. Staerkstes bestaetigtes fundamentaler Beat im Pool.",
       "canslim": {
         "C": "Q3-non-GAAP-EPS 20,07 USD (+70%, klarer Beat), Umsatz +36% auf 5,1 Mrd USD.",
         "A": "Dupixent-Kollaborationsertrag +68%, Eylea HD +62%, Libtayo +51%.",
@@ -71,51 +49,7 @@
         "S": "SCHWACH -- keine aktuellen Rueckkaufdaten verifizierbar.",
         "L": "Staerkstes bestaetigtes Setup im Pool, breitester Produkt-Beat.",
         "I": "Mehrere Kurszielanhebungen (bis 992 USD), hohe institutionelle Basis.",
-        "M": "NICHT ERFUELLT -- ROT, S&P 500/Nasdaq fallen rund 3% nach Fed-Hike, kein Follow-Through-Day."
-      }
-    },
-    {
-      "ticker": "AAPL",
-      "company": "Apple Inc.",
-      "sector": "Technologie / Consumer Hardware und Services (iPhone, Mac, Services)",
-      "price": 341.43,
-      "pattern": "kurz_vor_pivot",
-      "chart_pattern": "Rund 5,38% unter dem Allzeithoch 360,83 USD (Schlusskurs 341,43 USD, 10.12., -3,08%).",
-      "status": "KURZ VOR DEM AUSBRUCH -- rund 5,38% unter dem Allzeithoch 360,83 USD (13.11.), Abstand hat sich durch den Ausverkauf vergroessert.",
-      "setup": "FQ4 FY26 (30.10.): Rekordumsatz 114,5 Mrd USD (+12%), EPS 2,10 USD (+14%). iPhone-Umsatz +17,5% auf 57,6 Mrd USD, Services-Rekord 31,6 Mrd USD. Schlusskurs 341,43 USD (10.12.).",
-      "buy_trigger": "Kauf bei Rueckeroberung von 352 USD mit Volumenanstieg, danach Ausbruch ueber 360,83 USD; Stop unter dem Tief der Konsolidierung.",
-      "pct_from_ath": 5.38,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. VORSICHT: fiel am 10.12. mit -3,08% staerker als die Vergleichsgruppe -- moegliche Schwaeche der relativen Staerke beobachten.",
-      "canslim": {
-        "C": "FQ4-Umsatz 114,5 Mrd USD (+12%), EPS 2,10 USD (+14%), iPhone +17,5%.",
-        "A": "Guidance Feiertagsquartal +7 bis +10%, Services weiter zweistellig.",
-        "N": "Neuer iPhone-Zyklus nachfragestark, AI/Siri-Narrativ als Katalysator.",
-        "S": "Rueckkaufprogramm ueber rd. 100 Mrd USD nach Rekordquartal.",
-        "L": "SCHWACH -- fiel am 10.12. mit -3,08% staerker als die Vergleichsgruppe.",
-        "I": "Kurszielanhebungen im November, Analysten-Konsens aber nahe am Kurs.",
-        "M": "NICHT ERFUELLT -- ROT, S&P 500/Nasdaq fallen rund 3% nach Fed-Hike, kein Follow-Through-Day."
-      }
-    },
-    {
-      "ticker": "ABBV",
-      "company": "AbbVie Inc.",
-      "sector": "Biopharma / Immunologie und Neuroscience (Skyrizi, Rinvoq)",
-      "price": 293.04,
-      "pattern": "kurz_vor_pivot",
-      "chart_pattern": "Rund 3,28% unter dem Allzeithoch 302,98 USD (Schlusskurs 293,04 USD, 10.12., +0,51%) -- einziger Kursgewinn im Pool am Ausverkaufstag.",
-      "status": "KURZ VOR DEM AUSBRUCH -- rund 3,28% unter dem Allzeithoch 302,98 USD (25.11.), staerkste relative Staerke im Pool.",
-      "setup": "Q3 2026 (30.10.): Nettoumsatz 17,4 Mrd USD (+10,3%), adj. EPS 3,82 USD (leicht ueber Konsens). Schlusskurs 293,04 USD (10.12., +0,51% am Ausverkaufstag).",
-      "buy_trigger": "Kauf bei Ausbruch ueber 302,98 USD mit Volumen; Stop unter dem Tief der Konsolidierung.",
-      "pct_from_ath": 3.28,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Einziger Titel mit Kursgewinn am breiten Ausverkaufstag 10.12. -- staerkste relative Staerke im gesamten Pool.",
-      "canslim": {
-        "C": "Q3-Umsatz 17,4 Mrd USD (+10,3%), adj. EPS 3,82 USD (leicht ueber Konsens).",
-        "A": "SCHWACH -- Gesamtwachstum 10,3% unter dem 25%-CANSLIM-Zielwert.",
-        "N": "FDA-Zulassung Skyrizi SC bei Morbus Crohn, Apogee-Akquisition abgeschlossen.",
-        "S": "Einziger Titel mit Kursgewinn (+0,51%) am Ausverkaufstag 10.12.",
-        "L": "Skyrizi (+22,7%) und Rinvoq (+23,9%) treiben weiter das Wachstum.",
-        "I": "Breite Analysten-Unterstuetzung, 22 Buy-Ratings laut Aggregator.",
-        "M": "NICHT ERFUELLT -- ROT, S&P 500/Nasdaq fallen rund 3% nach Fed-Hike, kein Follow-Through-Day."
+        "M": "NICHT ERFUELLT -- ROT, Erholungsversuch 11.12. ohne Follow-Through-Day, Death Cross bestaetigt."
       }
     },
     {
@@ -129,7 +63,7 @@
       "setup": "Q3 2026 (29.10.): Umsatz +39% auf 24,4 Mrd USD (Beat), non-GAAP-EPS 7,48 USD (+7%, durch IPR&D-Sonderaufwand verzerrt). Mounjaro +65%, Zepbound US +48-49%. Schlusskurs 1.369,98 USD (10.12.).",
       "buy_trigger": "Kauf bei Rueckeroberung von 1.424 USD, danach Ausbruch ueber 1.475,25 USD mit starkem Volumen.",
       "pct_from_ath": 7.14,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Technisch am weitesten vom Pivot entfernt im Pool, aber durch drei frische Kurszielanhebungen (JPMorgan, Guggenheim, UBS) institutionell am staerksten gestuetzt.",
+      "reason": "KEIN NEUKAUF: Marktampel ROT trotz Erholungsversuch 11.12. ohne Follow-Through-Day. Technisch am weitesten vom Pivot entfernt, aber institutionell am staerksten gestuetzt.",
       "canslim": {
         "C": "SCHWACH -- Q3-EPS 7,48 USD nur +7%, durch IPR&D-Sonderaufwand verzerrt.",
         "A": "Mounjaro +65%, Zepbound US +48-49%, aber Preise sinken rund 15%.",
@@ -137,21 +71,84 @@
         "S": "Keine aktuellen Rueckkaufdaten verifizierbar.",
         "L": "Klarer Kategoriefuehrer GLP-1/Adipositas vor Novo Nordisk.",
         "I": "Frische Kurszielanhebungen: JPMorgan 1.750, Guggenheim 1.553, UBS 1.720 USD.",
-        "M": "NICHT ERFUELLT -- ROT, S&P 500/Nasdaq fallen rund 3% nach Fed-Hike, kein Follow-Through-Day."
+        "M": "NICHT ERFUELLT -- ROT, Erholungsversuch 11.12. ohne Follow-Through-Day, Death Cross bestaetigt."
+      }
+    },
+    {
+      "ticker": "V",
+      "company": "Visa Inc.",
+      "sector": "Finanzdienstleistungen / Zahlungsnetzwerke (Visa-Netzwerk, Kartenprozessierung)",
+      "price": 430.51,
+      "pattern": "kurz_vor_pivot",
+      "chart_pattern": "Schlusskurs 430,51 USD (10.12., -2,09%), rund 2,65% unter dem Pivot/Hoch 442,23 USD (05.11.).",
+      "status": "KURZ VOR DEM AUSBRUCH -- rund 2,65% unter dem Pivot 442,23 USD (05.11.), nach breitem Marktausverkauf etwas weiter entfernt als zuvor.",
+      "setup": "FQ4 FY26 (27.10.): non-GAAP-EPS 3,48 USD (+17%, Beat), Nettoumsatz 12,1 Mrd USD (+13%, Beat). CFO nennt 'agentic commerce' (UBS-Konferenz, 01.12.) als neuen Wachstumstreiber. Schlusskurs 430,51 USD (10.12.).",
+      "buy_trigger": "Kauf bei Ausbruch ueber 442,23 USD mit Volumen mind. 20% ueber dem 50-Tage-Schnitt; Stop unter dem Tief der aktuellen Konsolidierung.",
+      "pct_from_ath": 2.65,
+      "reason": "KEIN NEUKAUF: Marktampel ROT trotz Erholungsversuch 11.12. ohne Follow-Through-Day. Weiterhin solides, nicht ueberdehntes Setup.",
+      "canslim": {
+        "C": "FQ4-EPS 3,48 USD (+17%, Beat), Nettoumsatz 12,1 Mrd USD (+13%, Beat).",
+        "A": "FY26-EPS 13,27 USD (+16%); FY27-Guidance weiter zweistellig.",
+        "N": "'Agentic Commerce' als neue Wachstumsstory (CFO, 01.12.); Value-Added-Services-Umsatz +31%.",
+        "S": "Neues 20-Mrd-USD-Rueckkaufprogramm, 4,9 Mrd USD allein in FQ3.",
+        "L": "Dominantes Zahlungsnetzwerk, Marktfuehrerschaft vor Mastercard.",
+        "I": "Analysten-Konsens Buy, Kursziele 416-422 USD ueber aktuellem Kurs.",
+        "M": "NICHT ERFUELLT -- ROT, Erholungsversuch 11.12. ohne Follow-Through-Day, Death Cross bestaetigt."
+      }
+    },
+    {
+      "ticker": "ABBV",
+      "company": "AbbVie Inc.",
+      "sector": "Biopharma / Immunologie und Neuroscience (Skyrizi, Rinvoq)",
+      "price": 293.04,
+      "pattern": "kurz_vor_pivot",
+      "chart_pattern": "Rund 3,28% unter dem Allzeithoch 302,98 USD (Schlusskurs 293,04 USD, 10.12., +0,51%) -- einziger Kursgewinn im Pool am Ausverkaufstag.",
+      "status": "KURZ VOR DEM AUSBRUCH -- rund 3,28% unter dem Allzeithoch 302,98 USD (25.11.), staerkste relative Staerke im Pool.",
+      "setup": "Q3 2026 (30.10.): Nettoumsatz 17,4 Mrd USD (+10,3%), adj. EPS 3,82 USD (leicht ueber Konsens). Evercore ISI hob Kursziel auf 300 USD an, Analysten-Konsensziel auf 319 USD gestiegen (von 244 USD vor einem Jahr). Schlusskurs 293,04 USD (10.12.).",
+      "buy_trigger": "Kauf bei Ausbruch ueber 302,98 USD mit Volumen; Stop unter dem Tief der Konsolidierung.",
+      "pct_from_ath": 3.28,
+      "reason": "KEIN NEUKAUF: Marktampel ROT trotz Erholungsversuch 11.12. ohne Follow-Through-Day. Einziger Titel mit Kursgewinn am Ausverkaufstag 10.12. -- staerkste relative Staerke im Pool.",
+      "canslim": {
+        "C": "Q3-Umsatz 17,4 Mrd USD (+10,3%), adj. EPS 3,82 USD (leicht ueber Konsens).",
+        "A": "SCHWACH -- Gesamtwachstum 10,3% unter dem 25%-CANSLIM-Zielwert.",
+        "N": "FDA-Zulassung Skyrizi SC bei Morbus Crohn, Apogee-Akquisition abgeschlossen.",
+        "S": "Einziger Titel mit Kursgewinn (+0,51%) am Ausverkaufstag 10.12.",
+        "L": "Skyrizi (+22,7%) und Rinvoq (+23,9%) treiben weiter das Wachstum.",
+        "I": "Kurszielanhebung Evercore ISI auf 300 USD, Konsensziel auf 319 USD gestiegen.",
+        "M": "NICHT ERFUELLT -- ROT, Erholungsversuch 11.12. ohne Follow-Through-Day, Death Cross bestaetigt."
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple Inc.",
+      "sector": "Technologie / Consumer Hardware und Services (iPhone, Mac, Services)",
+      "price": 341.43,
+      "pattern": "kurz_vor_pivot",
+      "chart_pattern": "Rund 5,38% unter dem Allzeithoch 360,83 USD (Schlusskurs 341,43 USD, 10.12., -3,08%) -- weitester Abstand der sechs Titel.",
+      "status": "KURZ VOR DEM AUSBRUCH -- rund 5,38% unter dem Allzeithoch 360,83 USD (13.11.), Abstand durch den Ausverkauf vergroessert.",
+      "setup": "FQ4 FY26 (30.10.): Rekordumsatz 114,5 Mrd USD (+12%), EPS 2,10 USD (+14%). iPhone-Umsatz +17,5% auf 57,6 Mrd USD, Services-Rekord 31,6 Mrd USD. Marktkapitalisierung beruehrte 5 Bio. USD am 07.12. Schlusskurs 341,43 USD (10.12.).",
+      "buy_trigger": "Kauf bei Rueckeroberung von 352 USD mit Volumenanstieg, danach Ausbruch ueber 360,83 USD; Stop unter dem Tief der Konsolidierung.",
+      "pct_from_ath": 5.38,
+      "reason": "KEIN NEUKAUF: Marktampel ROT trotz Erholungsversuch 11.12. ohne Follow-Through-Day. Weitester Abstand vom Pivot im Pool, zuletzt relativ schwaecher als die Vergleichsgruppe.",
+      "canslim": {
+        "C": "FQ4-Umsatz 114,5 Mrd USD (+12%), EPS 2,10 USD (+14%), iPhone +17,5%.",
+        "A": "Guidance Feiertagsquartal +7 bis +10%, Services weiter zweistellig.",
+        "N": "Neuer iPhone-Zyklus nachfragestark, AI/Siri-Narrativ als Katalysator.",
+        "S": "Rueckkaufprogramm ueber rd. 100 Mrd USD nach Rekordquartal.",
+        "L": "SCHWACH -- fiel am 10.12. mit -3,08% staerker als die Vergleichsgruppe.",
+        "I": "Marktkapitalisierung beruehrte 5 Bio. USD (07.12.), Analysten-Konsens aber nahe am Kurs.",
+        "M": "NICHT ERFUELLT -- ROT, Erholungsversuch 11.12. ohne Follow-Through-Day, Death Cross bestaetigt."
       }
     }
   ],
   "filtered_out": [
-    "MSI: Fundamental weiterhin stark (Rekord-Backlog, angehobene Guidance), aber Kurs faellt seit dem Ausbruch vom 27.11. kontinuierlich weiter (-5,20% vom Hoch) ohne neue Basisbildung -- erst bei sauberer neuer Basis wieder aufnehmen.",
-    "BOX: Nach Q3-Beat am 01.12. inzwischen 8,06% unter dem Hoch und damit ausserhalb des Screening-Fensters; Umsatzwachstum von nur 11% bleibt unter dem 25%-Zielwert.",
-    "PANW: Neues Allzeithoch am 08.12., danach drei Tage in Folge gefallen (zuletzt -8,76% vom Hoch) -- zu bruechig nach dem Ausbruch, keine Aufnahme.",
-    "DXCM: 15,7% unter dem Hoch vom 05.11. -- zu weit entfernt fuer ein Breakout-Setup.",
-    "VRSN: 6,37% unter dem Hoch, aber weiter fallend und ohne erkennbaren Katalysator fuer einen Ausbruch.",
-    "CB: Chartdistanz zum Hoch waere passend (4,66%), aber Underwriting-Qualitaet verschlechtert sich (Combined Ratio 84,1% vs. 81,8%, Katastrophenschaeden deutlich hoeher) -- fundamental nicht ausreichend.",
-    "DGX: Drittes Beat-und-Guidance-Anhebung-Quartal in Folge, aber explizite 2027-Gegenwinde (PAMA-Kuerzungen, Cybervorfall) und Umsatzwachstum unter dem CANSLIM-Zielwert -- bei besserer 2027-Guidance (Berichtstermin ca. 09.02.) erneut pruefen.",
-    "COST: FQ1-FY27-Zahlen vom 10.12. mit verhaltener bis negativer Kursreaktion (-1,38%) auf erhoehtem Volumen -- 'Sell the News'; EPS-Zahlen nicht zweitquellenfest verifizierbar, Umsatzwachstum historisch unter dem Zielwert.",
-    "SMMT: Weiterhin keine verlaesslichen aktuellen Kursdaten auffindbar, zudem nach dem +92%-Tagesspike vom 30.11. ohnehin zu parabolisch fuer ein handelbares Setup.",
-    "CDW: Keine neuen Daten gegenueber dem Vorlauf -- fundamental weiterhin nicht ausreichend bestaetigt.",
-    "SN/ROIV: Weiterhin keine verlaesslichen aktuellen Kursdaten auffindbar -- keine Aufnahme ohne verifizierte Zahlen."
+    "AVGO: Starkes Q4-Beat (EPS 3,91 USD, Umsatz 35,4 Mrd USD +97%, FY27-AI-Umsatzguidance auf 125 Mrd USD angehoben), aber Kurs ist ein emotionaler V-Rebound nach Einbruch (-8% am 04.12., dann +9% am 10./11.12.) ohne saubere Basis -- kein valider Einstiegspunkt, erneut pruefen sobald eine Basis entsteht.",
+    "ANET: Rund 4,7% unter dem Hoch Mitte November nach starkem Q3-Beat, aber keine verifizierbaren Kursdaten fuer Dezember -- nicht aufgenommen, erneut pruefen.",
+    "NVDA: Kursverfall auf rund -46% vom Hoch nach gemeldeten Bilanzkontroll-Schwaechen und verzoegerter 10-Q-Einreichung -- klar gebrochener Titel, keine Aufnahme.",
+    "AXON: Rund -55 bis -65% vom Hoch, klarer Abwaertstrend (-27,7% im Monat) -- kein Pivot in Sicht.",
+    "PLTR: Noch in Erholung nach Korrektur (Tief 143,49 USD am 20.11.), rund 17% unter ATH 212,94 USD -- noch keine saubere neue Basis.",
+    "PANW: Ueberdehnt nach neuem ATH 461,80 USD am 03.12. (+13,8% an diesem Tag) und rund +150% YTD -- zu weit nach dem Ausbruch gelaufen.",
+    "JPM: Abwaertstrend, rund 13,6% unter dem 52-Wochen-Hoch 366,50 USD -- entfernt sich vom Pivot statt sich zu naehern.",
+    "MA, COIN, APP, MRVL, GEV, GE, HWM, CEG, VRT, ISRG, ORCL, CRWD: keine ausreichend aktuellen/verifizierten Kursdaten fuer November/Dezember gefunden -- keine Aufnahme ohne verifizierte Zahlen."
   ]
 }
