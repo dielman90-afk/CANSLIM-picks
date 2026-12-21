@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20",
-  "run": 167,
+  "updated": "2026-12-21",
+  "run": 168,
   "market_signal": "ROT",
-  "market_summary": "ROT: Wochenende, keine neue Sitzung seit Fr. 18.12. (S&P +1,46% auf 7.301) -- FTD fruehestens Mo. 21.12. moeglich.",
+  "market_summary": "ROT: Mo. 21.12. vorboerslich, keine neue Sitzung seit Fr. 18.12. (S&P +1,46% auf 7.301) -- FTD-Entscheidung erst am heutigen Schlusskurs (Tag 4).",
   "picks_summary": "0 Picks (ROT) -- Watchlist unveraendert: REGN/AMGN/V/MA/FROG/PLMR nahe am Pivot, CSCO am Pivot, ANET bereits ausgedehnt.",
-  "market_note": "Dieser Lauf erfolgt Sonntagfrueh (20.12.), ohne dass seit dem letzten Lauf eine neue Handelssitzung stattgefunden hat -- Freitag, 18.12.2026, bleibt der aktuellste Schlusstand: S&P 500 +1,46% auf 7.301,33 Punkte, Dow Jones +1,23% auf 49.574,63 Punkte, Nasdaq Composite +1,92% auf 24.888,18 Punkte, Russell 2000 +0,72% auf 2.687,17 Punkte -- der dritte Gewinntag in Folge fuer alle vier Indizes. VIX bei 17,39 (-14,67%), erstmals seit Wochen wieder unter der Marke von 20. Die Marktbreite am Freitag war aussergewoehnlich stark (441 von 500 S&P-Werten im Plus zur Mittagszeit laut Ryan Detrick/Carson Group; ca. 70 Mrd. USD SPX-ETF-Zufluesse binnen einer Woche laut Wells Fargo). Nach IBD-Konvention ist der 16.12. Tag 1 des laufenden Rallye-Versuchs, der 17.12. Tag 2 und der 18.12. Tag 3 -- ein Follow-Through-Day (fruehestens Tag 4) ist wegen des Wochenendes erst ab Montag, 21.12. moeglich. Der Nasdaq-100-Death-Cross (seit 15./16.12.) sowie der SOX-Death-Cross bleiben unveraendert aktiv, da seit Freitag keine neue Sitzung vorliegt und somit keine Neuverifikation moeglich ist. Der S&P 500 liegt weiterhin 6,6% unter seinem Allzeithoch vom 06.10. (7.818,93 Punkte), der Nasdaq Composite 9,8% unter seinem Hoch. FAZIT: Keine neuen Marktdaten seit Freitag -- die Ampel bleibt ROT, da weiterhin kein bestaetigter Follow-Through-Day vorliegt und der Nasdaq-100-Death-Cross aktiv ist. Ein moeglicher Wechsel auf GELB/GRUEN ist fruehestens ab Montag, 21.12., abhaengig vom Verlauf der naechsten Handelssitzung.",
-  "picks_note": "0 Picks, da Marktampel ROT (unveraendert seit Fr. 18.12., keine neue Sitzung am Wochenende) jeden Neukauf ausschliesst -- ohne bestaetigten Follow-Through-Day ist das M-Kriterium nicht erfuellt, daher werden auch technisch reife Setups vorerst nur beobachtet. Watchlist unveraendert gegenueber dem letzten Lauf: REGN (3,6% unter dem Hoch 1.068,00 USD) und AMGN (2,7% unter 488,53 USD) bleiben die pivotnaehesten Grosstitel, gefolgt von V (3,2% unter 442,23 USD) und MA (4,0% unter 682,16 USD). FROG (2,9% unter dem neuen Intraday-Hoch 124,12 USD) und PLMR (3,0% unter 174,00 USD) konsolidieren weiter knapp vor dem Ausbruch in sauberen, ruhigen Basen. CSCO bleibt direkt am Breakout-Punkt (1,0% unter dem Allzeithoch 132,32 USD vom 18.12.) bei sehr starkem fundamentalem Hintergrund -- die Schlusskurs-Bestaetigung ueber 132,32 USD mit hohem Volumen steht weiterhin aus. ANET bleibt trotz intaktem, fundamental bestaetigtem Ausbruch kein Aufnahme-Kandidat: nach zwei starken Tagen in Folge bereits ca. 21% ueber der 50-Tage-Linie ausgedehnt, zusaetzlich belastet von erheblichen Insider-Verkaeufen -- Chase-Risiko. GEPRUEFT, WEITERHIN NICHT AUFGENOMMEN: PANW (Allzeithoch 503,50 USD intraday am 18.12., aber Schluss 487,45 USD deutlich darunter -- klimaktischer Tag statt sauberem Ausbruch, zudem EPS-Wachstum unter CANSLIM-Zielwert); LSCC (weiterhin ca. 16% ueber dem IBD-Pivot); MU (starke Zahlen, aber Ausblick nur knapp ueber Konsens und Abstufung). DATENHINWEIS: Fuer REGN liegt der naechste Berichtstermin bei 29.01.2027 vor; fuer AMGN/V/MA/ANET/FROG/PLMR/CSCO weiterhin nur unbestaetigte Schaetzungen (Ende Januar bis Mitte Februar 2027), daher ueberall weggelassen. Saemtliche Kennzahlen und Kursstaende sind unveraendert seit dem Lauf vom 19.12., da am Wochenende keine neue Handelssitzung stattgefunden hat.",
+  "market_note": "Dieser Lauf erfolgt Montagfrueh (21.12.) vor Handelsbeginn, ohne dass seit dem letzten Lauf eine neue Handelssitzung stattgefunden hat -- Freitag, 18.12.2026, bleibt der aktuellste Schlusstand: S&P 500 +1,46% auf 7.301,33 Punkte, Dow Jones +1,23% auf 49.574,63 Punkte, Nasdaq Composite +1,92% auf 24.888,18 Punkte, Russell 2000 +0,72% auf 2.687,17 Punkte -- der dritte Gewinntag in Folge fuer alle vier Indizes. VIX bei 17,39 (-14,67%), erstmals seit Wochen wieder unter der Marke von 20. Die Marktbreite am Freitag war aussergewoehnlich stark (441 von 500 S&P-Werten im Plus zur Mittagszeit laut Ryan Detrick/Carson Group; ca. 70 Mrd. USD SPX-ETF-Zufluesse binnen einer Woche laut Wells Fargo). Nach IBD-Konvention ist der 16.12. Tag 1 des laufenden Rallye-Versuchs, der 17.12. Tag 2 und der 18.12. Tag 3 -- der heutige Montag, 21.12., ist damit Tag 4 und der fruehestmoegliche Follow-Through-Day; eine Bestaetigung ist erst mit dem heutigen Schlusskurs moeglich, dieser Lauf entsteht vor Handelsbeginn und enthaelt noch keine neuen Kursdaten. Der Nasdaq-100-Death-Cross (seit 15./16.12.) sowie der SOX-Death-Cross bleiben unveraendert aktiv, da seit Freitag keine neue Sitzung vorliegt und somit keine Neuverifikation moeglich ist. Der S&P 500 liegt weiterhin 6,6% unter seinem Allzeithoch vom 06.10. (7.818,93 Punkte), der Nasdaq Composite 9,8% unter seinem Hoch. FAZIT: Vor Handelsbeginn bleibt die Ampel ROT, da weiterhin kein bestaetigter Follow-Through-Day vorliegt und der Nasdaq-100-Death-Cross aktiv ist. Die eigentliche Entscheidung faellt am heutigen Schlusskurs (Tag 4 des Rallye-Versuchs seit 16.12.) -- ein Wechsel auf GELB/GRUEN ist fruehestens heute nach US-Handelsschluss moeglich, abhaengig von Kursgewinn und Volumen.",
+  "picks_note": "0 Picks, da Marktampel ROT (unveraendert seit Fr. 18.12., noch keine neue Sitzung) jeden Neukauf ausschliesst -- ohne bestaetigten Follow-Through-Day ist das M-Kriterium nicht erfuellt, daher werden auch technisch reife Setups vorerst nur beobachtet. Watchlist unveraendert gegenueber dem letzten Lauf: REGN (3,6% unter dem Hoch 1.068,00 USD) und AMGN (2,7% unter 488,53 USD) bleiben die pivotnaehesten Grosstitel, gefolgt von V (3,2% unter 442,23 USD) und MA (4,0% unter 682,16 USD). FROG (2,9% unter dem Intraday-Hoch 124,12 USD) und PLMR (3,0% unter 174,00 USD) konsolidieren weiter knapp vor dem Ausbruch in sauberen, ruhigen Basen. CSCO bleibt direkt am Breakout-Punkt (1,0% unter dem Allzeithoch 132,32 USD vom 18.12.) bei sehr starkem fundamentalem Hintergrund -- die Schlusskurs-Bestaetigung ueber 132,32 USD mit hohem Volumen steht weiterhin aus. ANET bleibt trotz intaktem, fundamental bestaetigtem Ausbruch kein Aufnahme-Kandidat: nach zwei starken Tagen in Folge bereits ca. 21% ueber der 50-Tage-Linie ausgedehnt, zusaetzlich belastet von erheblichen Insider-Verkaeufen -- Chase-Risiko. GEPRUEFT, WEITERHIN NICHT AUFGENOMMEN: PANW (Allzeithoch 503,50 USD intraday am 18.12., aber Schluss 487,45 USD deutlich darunter -- klimaktischer Tag statt sauberem Ausbruch, zudem EPS-Wachstum unter CANSLIM-Zielwert); LSCC (weiterhin ca. 16% ueber dem IBD-Pivot); MU (starke Zahlen, aber Ausblick nur knapp ueber Konsens und Abstufung). DATENHINWEIS: Fuer REGN liegt der naechste Berichtstermin bei 29.01.2027 vor; fuer AMGN/V/MA/ANET/FROG/PLMR/CSCO weiterhin nur unbestaetigte Schaetzungen (Ende Januar bis Mitte Februar 2027), daher ueberall weggelassen. Saemtliche Kennzahlen und Kursstaende sind unveraendert seit dem Lauf vom 20.12., da seit Freitag keine neue Handelssitzung stattgefunden hat -- dieser Lauf (21.12.) entsteht vor Handelsbeginn, eine Neuverifikation folgt nach dem heutigen Schlusskurs.",
   "picks": [],
   "watchlist": [
     {
@@ -19,7 +19,7 @@
       "setup": "Q1 FY27 (12.11.): Umsatz 18,5 Mrd. USD (+24% YoY), GAAP-EPS +58%, non-GAAP-EPS +40%. FY27-Ausblick angehoben (EPS 5,47-5,53 USD), AI-Infra-Umsatzziel von 7,5 auf 9 Mrd. USD erhoeht.",
       "buy_trigger": "Kauf bei bestaetigtem Schluss ueber 132,32 USD mit Volumen mind. 20% ueber dem Durchschnitt; Stop unter 120 USD.",
       "pct_from_ath": 1.02,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Sehr starkes Zahlenfundament (EPS +40-58%, Umsatz +24%, AI-Infra-Rampe), Ausbruch ueber das Allzeithoch laeuft, aber Schlusskurs-Bestaetigung ueber 132,32 USD steht weiterhin aus. Unveraendert seit Fr. 18.12., keine neue Sitzung am Wochenende.",
+      "reason": "KEIN NEUKAUF: Marktampel ROT. Sehr starkes Zahlenfundament (EPS +40-58%, Umsatz +24%, AI-Infra-Rampe), Ausbruch ueber das Allzeithoch laeuft, aber Schlusskurs-Bestaetigung ueber 132,32 USD steht weiterhin aus. Unveraendert seit Fr. 18.12., Bericht entsteht vor Handelsbeginn am Mo. 21.12.",
       "canslim": {
         "C": "Q1 FY27: Umsatz +24% YoY, GAAP-EPS +58%, non-GAAP-EPS +40% -- klarer Beat.",
         "A": "FY27-Ausblick angehoben: EPS-Ziel 5,47-5,53 USD, AI-Infra-Umsatzziel auf 9 Mrd. USD.",
@@ -27,7 +27,7 @@
         "S": "SCHWACH -- aktuelle Rueckkaufdaten nicht verifizierbar.",
         "L": "Allzeithoch am 18.12. (132,32 USD intraday) trotz Markt 6,6% unter seinem Hoch -- starke Eigenstaerke.",
         "I": "SCHWACH -- Konsens Buy (28 Analysten), aber Kursziel-Schnitt 129,04 USD liegt bereits unter dem Kurs.",
-        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day, fruehestens ab Mo. 21.12."
+        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day; Tag 4 des Rallye-Versuchs ist erst der heutige Schlusskurs (21.12.)."
       }
     },
     {
@@ -49,7 +49,7 @@
         "S": "Keine Rueckkaufdaten verifizierbar.",
         "L": "Sehr hohe relative Staerke, neues 52-Wochen-Hoch am 18.12. beruehrt.",
         "I": "Konsens Strong Buy, Kursziel 118,33 USD; TD Cowen 135, mehrere Anhebungen nach Q3.",
-        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day, fruehestens ab Mo. 21.12."
+        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day; Tag 4 des Rallye-Versuchs ist erst der heutige Schlusskurs (21.12.)."
       }
     },
     {
@@ -71,7 +71,7 @@
         "S": "SCHWACH -- niedriges Volumen, keine erkennbare Akkumulation.",
         "L": "Defensiver Sektor mit Eigenstaerke, 3,0% unter 52-Wochen-Hoch.",
         "I": "Konsens Buy, Kursziel 174,17 USD (KBW 172, Piper/Truist 174-175).",
-        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day, fruehestens ab Mo. 21.12."
+        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day; Tag 4 des Rallye-Versuchs ist erst der heutige Schlusskurs (21.12.)."
       }
     },
     {
@@ -94,7 +94,7 @@
         "S": "SCHWACH -- aktuelle Rueckkaufdaten nicht verifizierbar.",
         "L": "Fuehrender Grossbiotech-Titel, deutlich staerker als der S&P 500 auf Jahressicht.",
         "I": "BofA (1.104), Barclays (1.075), Wells Fargo (1.140 USD) zuletzt angehoben.",
-        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day, fruehestens ab Mo. 21.12."
+        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day; Tag 4 des Rallye-Versuchs ist erst der heutige Schlusskurs (21.12.)."
       }
     },
     {
@@ -116,7 +116,7 @@
         "S": "SCHWACH -- aktuelle Rueckkaufdaten nicht verifizierbar.",
         "L": "SCHWACH -- in diesem Lauf nicht neu auf relative Staerke verifiziert.",
         "I": "SCHWACH -- Freedom Broker Abstufung auf Hold, Konsens-Kursziel (445,71) unter dem Kurs.",
-        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day, fruehestens ab Mo. 21.12."
+        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day; Tag 4 des Rallye-Versuchs ist erst der heutige Schlusskurs (21.12.)."
       }
     },
     {
@@ -138,7 +138,7 @@
         "S": "Laufendes Rueckkaufprogramm stuetzt EPS.",
         "L": "Dominantes Zahlungsnetzwerk vor Mastercard, defensiv im Rallye-Umfeld.",
         "I": "Analysten-Konsens weiterhin Strong Buy, Kursziel 459,31 USD.",
-        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day, fruehestens ab Mo. 21.12."
+        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day; Tag 4 des Rallye-Versuchs ist erst der heutige Schlusskurs (21.12.)."
       }
     },
     {
@@ -160,7 +160,7 @@
         "S": "Neues Rueckkaufprogramm 16 Mrd. USD stuetzt EPS.",
         "L": "Globaler Zahlungs-Duopolist, zuletzt mehr Momentum als Visa.",
         "I": "TD Cowen (781), Guggenheim (795, Buy), Wedbush (751, Outperform) zuletzt angehoben.",
-        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day, fruehestens ab Mo. 21.12."
+        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day; Tag 4 des Rallye-Versuchs ist erst der heutige Schlusskurs (21.12.)."
       }
     },
     {
@@ -173,15 +173,15 @@
       "status": "UEBERDEHNT -- bereits ca. 21% ueber der 50-Tage-Linie nach zwei starken Tagen in Folge, zu weit gelaufen fuer eine Neuaufnahme.",
       "setup": "Q3 2026: Umsatz 3,66 Mrd. USD (+58,5% YoY), EPS 1,20 USD (+60% YoY, Konsens 1,08 geschlagen).",
       "buy_trigger": "Kein Neukauf bei ROT. Bei GELB/GRUEN: wegen der starken Ausdehnung nur bei Ruecksetzer auf 217-220 USD mit Volumenbestaetigung, nicht hier nachjagen.",
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Bestes Einzel-Setup im Pool bleibt intakt, aber nach zwei starken Tagen in Folge bereits deutlich ausgedehnt (+21% ueber 50-Tage-Linie) -- Chase-Risiko, zusaetzlich erhebliche Insider-Verkaeufe. Unveraendert seit Fr. 18.12.",
+      "reason": "KEIN NEUKAUF: Marktampel ROT. Bestes Einzel-Setup im Pool bleibt intakt, aber nach zwei starken Tagen in Folge bereits deutlich ausgedehnt (+21% ueber 50-Tage-Linie) -- Chase-Risiko, zusaetzlich erhebliche Insider-Verkaeufe (ueber 1,8 Mrd. USD in 12 Monaten laut Form-4-Filings). Unveraendert seit Fr. 18.12.",
       "canslim": {
         "C": "Q3-Umsatz +58,5% YoY, EPS +60% YoY (1,20 vs. 0,75 USD) -- starker Beat.",
         "A": "FY27-Ausblick: Umsatzwachstum 38-40% auf ca. 18,5 Mrd. USD.",
         "N": "KI-Netzwerk-Hardware; JPMorgan fuehrt ANET auf seiner Analyst Focus List.",
-        "S": "SCHWACH -- erhebliche Insider-Verkaeufe (CEO u.a., ~729 Mio. USD in 90 Tagen).",
+        "S": "SCHWACH -- erhebliche Insider-Verkaeufe (CEO u.a., mehrere hundert Mio. USD in den letzten 12 Monaten).",
         "L": "Neues Allzeithoch trotz Markt noch 6,6% unter seinem Hoch -- fuehrender Netzwerktitel.",
         "I": "Konsens Strong Buy, Kursziel 249,65 USD; JPMorgan 270, UBS 291.",
-        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day, fruehestens ab Mo. 21.12."
+        "M": "NICHT ERFUELLT -- ROT, kein Follow-Through-Day; Tag 4 des Rallye-Versuchs ist erst der heutige Schlusskurs (21.12.)."
       }
     }
   ],
