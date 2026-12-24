@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23",
-  "run": 170,
+  "updated": "2026-12-24",
+  "run": 171,
   "market_signal": "ROT",
-  "market_summary": "ROT: Tag 5 (22.12.) fiel -0,42% (S&P) / -1,08% (Nasdaq), Chips -4,57% zweiter Verlusttag -- kein FTD, Fenster bis ca. 30.12.",
-  "picks_summary": "0 Picks (ROT) -- V (0,8%), MA, PLMR, REGN kurz vor Pivot, CSCO kuerzlich ausgebrochen; FROG/AMGN/ANET entfernt.",
-  "market_note": "Dienstag, 22.12.2026, war nach IBD-Zaehlung Tag 5 des am 16.12. begonnenen Rallye-Versuchs -- der erste moegliche FTD-Tag nach dem verfehlten Tag 4. Ergebnis: S&P 500 -0,42% auf 7.318,07 Punkte, Dow Jones -0,04% auf 49.781,23 Punkte, Nasdaq Composite -1,08% auf 24.745,98 Punkte, Russell 2000 -0,70% auf 2.676,87 Punkte -- der erste Verlusttag nach vier Gewinntagen in Folge, damit klar kein Follow-Through-Day. Haupttreiber der Schwaeche war der Halbleitersektor: PHLX Semiconductor Index -4,57% (zweiter Verlusttag in Folge), AMD -5,80%, Lam Research -5,78%. Energie stabilisierte dagegen (Chevron +1,96%, Exxon +1,78%). VIX bei 17,35 (+2,06%), leicht erhoeht, aber weiterhin unter der Warnschwelle 20. Der Rallye-Versuch bleibt formal intakt, da das Tief vom Starttag (15.12., S&P-Schlusskurs 6.893,46) nicht unterschritten wurde; das IBD-Fenster fuer einen gueltigen Follow-Through-Day laeuft damit weiter bis etwa Tag 10 (ca. 30.12.). Der Nasdaq-100-Death-Cross (50-Tage-Linie unter 200-Tage-Linie, zuletzt um den 15.12. bestaetigt) bleibt nach aktuellem Kenntnisstand aktiv -- keine Neuverifikation in diesem Lauf. FAZIT: Marktampel bleibt ROT. Tag 5 hat die FTD-Schwelle nicht nur verfehlt, sondern drehte ins Minus; vor allem die erneute Halbleiterschwaeche ist ein Warnsignal fuer die Breite der Erholung. Ein Wechsel auf GELB/GRUEN setzt weiterhin einen Tagesgewinn von rund 1,25%+ auf hoeherem Volumen voraus, fruehestens an einem der naechsten Tage des laufenden Rallye-Versuchs.",
-  "picks_note": "0 Picks, da Marktampel ROT jeden Neukauf ausschliesst -- auch technisch reife Setups werden nur beobachtet, nicht gekauft. V (Visa) ruecht mit nur noch 0,8% Abstand zum Allzeithoch 442,23 USD am naechsten an den Pivot heran und wird nach fundamentaler Pruefung (Q4 FY26: Adj.-EPS 3,48 USD, +17% YoY, Beat; Umsatz 12,1 Mrd. USD, +13%; FY26 gesamt: Umsatz 46 Mrd. USD, +15%, Adj.-EPS 13,27 USD, +16%) neu in die Watchlist aufgenommen. MA (Mastercard) folgt mit 1,8% Abstand nach starkem Q3 (Adj.-EPS 5,31 USD, +21% YoY, Beat; Umsatz 9,81 Mrd. USD, +14%). PLMR haelt den Abstand zum neuen Hoch 174,72 USD konstant bei rund 1,8%. REGN bleibt mit 3,4% Abstand fundamental das staerkste Setup im Pool, technisch unveraendert seitwaerts konsolidierend. CSCO wird weiterhin als 'kuerzlich ausgebrochen' gefuehrt und pausiert nach fuenf starken Tagen mit einem leichten Ruecksetzer (-0,67% am 22.12.) nahe am Allzeithoch, ohne dass der Ausbruch vom 18.12. verletzt wurde. ENTFERNT: FROG nach Reversal am 22.12. (-4,16%) -- Abstand zum Pivot 122,67-124,12 USD auf 6,7% gewachsen (vorher 1,5%), Setup damit technisch entwertet. AMGN nach weiter wachsendem Abstand zum Hoch 488,53 USD (4,4% vs. 3,8% im Vorlauf) -- relative Staerke laesst sichtbar nach. ANET bleibt draussen: trotz fundamental intaktem Ausbruch weiterhin zu weit von der 50-Tage-Linie entfernt (Chase-Risiko) und von erheblichen Insider-Verkaeufen belastet, keine neue, handelbare Basis erkennbar. DATENHINWEIS: Fuer REGN liegt der naechste Berichtstermin bestaetigt bei 29.01.2027 vor; fuer CSCO/PLMR/V/MA weiterhin kein offiziell bestaetigter Termin (V/MA voraussichtlich Ende Januar 2027, von den Unternehmen noch nicht terminiert), daher ueberall weggelassen. GEPRUEFT, WEITERHIN NICHT AUFGENOMMEN (aus dem Vorlauf uebernommen, in diesem Lauf nicht neu verifiziert): PANW, LSCC, MU sowie die breitere Cybersecurity-Gruppe (CRWD, NET, ZS, FTNT, OKTA, CHKP, S).",
+  "market_summary": "ROT: Tag 6 (23.12.) Erholung +0,82% (S&P)/+1,14% (Nasdaq) nach Chip-Exportschock -- kein FTD, Fenster bis ca. 30.12.",
+  "picks_summary": "0 Picks (ROT) -- V (0,8%), MA, PLMR, REGN kurz vor Pivot, CSCO kuerzlich ausgebrochen; Markt erholte sich, aber ohne FTD.",
+  "market_note": "Dienstag, 22.12.2026 (Tag 5 des am 16.12. begonnenen Rallye-Versuchs), fiel der Markt deutlich: S&P 500 -0,42% auf 7.318,07 Punkte, Nasdaq Composite -1,08% auf 24.745,98 Punkte, ausgeloest durch die Verabschiedung eines verschaerften Chip-Exportkontrollgesetzes gegen China im US-Repraesentantenhaus (331:0 Stimmen, liegt zur Unterschrift bei Praesident Trump); Nvidia fiel um rund 4,6-4,9%, S&P Global stufte Nvidias Kreditrating wegen moeglicher Exportkontroll-Verstoesse herab, der Philadelphia Semiconductor Index (SOX) verlor rund 4,6%. Mittwoch, 23.12.2026 (Tag 6), erholte sich der Markt deutlich: Dow Jones +325,23 Punkte (+0,65%) auf 50.106,46 (erster Schluss ueber 50.000 seit dem 9.12.), S&P 500 +60,37 Punkte (+0,82%) auf 7.378,44 (hoechster Schluss seit 3.12.), Nasdaq Composite +282,98 Punkte (+1,14%) auf 25.028,96 (hoechster Schluss seit 13.11.). Treiber war eine Erholung der Chipwerte (Nvidia rund +4,4%) sowie eine von Trump angekuendigte und von China bestaetigte Verlaengerung des US-chinesischen Handelswaffenstillstands (Details zu Laufzeit und Chip-Exportteil am 23.12. unbestaetigt). Trotz der kraeftigen Erholung bleibt dies kein Follow-Through-Day: Der Nasdaq-Gewinn von 1,14% liegt unter der ueblichen IBD-Schwelle von rund 1,25%, und ein belastbarer Volumenvergleich zum Vortag konnte nicht verifiziert werden. Heute, 24.12., ist wegen Heiligabend ein verkuerzter Handelstag (Schluss 19 Uhr MEZ); zum Zeitpunkt dieses Laufs (vor Handelsbeginn) lagen noch keine Kurse vor, und ein belastbarer FTD an einem volumenarmen Kurztag ist ohnehin unwahrscheinlich. Der Rallye-Versuch bleibt formal intakt (Tief vom Starttag 15.12., S&P-Schlusskurs 6.893,46, nicht unterschritten); das IBD-Fenster fuer einen gueltigen Follow-Through-Day laeuft weiter bis etwa Tag 10 (ca. 30.12.). VIX-Schlusskurs fuer den 23.12. war nicht verifizierbar; am 22.12. lag er bei 17,35 (+2,06%), weiterhin unter der Warnschwelle 20. FAZIT: Marktampel bleibt ROT. Die Erholung vom 23.12. ist ermutigend und zeigt, dass der Rallye-Versuch nach dem Chip-Schock nicht gebrochen ist, erfuellt aber mangels bestaetigtem Volumen und mit einem Nasdaq-Gewinn knapp unter der FTD-Schwelle noch nicht die Kriterien fuer einen Follow-Through-Day. Ein Wechsel auf GELB/GRUEN bleibt moeglich, sobald ein Tagesgewinn von rund 1,25%+ auf hoeherem Volumen an einem der naechsten Tage des laufenden Rallye-Versuchs (bis ca. 30.12.) eintritt.",
+  "picks_note": "0 Picks, da Marktampel ROT jeden Neukauf ausschliesst -- auch technisch reife Setups werden nur beobachtet, nicht gekauft. Fuer die fuenf Watchlist-Positionen liegen weiterhin nur fuer den 22.12. unabhaengig verifizierte Kursdaten vor; zuverlaessige frische Schlusskurse fuer den Erholungstag 23.12. und den verkuerzten Handelstag 24.12. (Heiligabend) waren zum Zeitpunkt der Analyse nicht auffindbar, daher wird die Watchlist mit dem zuletzt verifizierten Stand vom 22.12. fortgeschrieben. V (Visa) bleibt mit 438,72 USD (22.12.) am naechsten am Pivot/Allzeithoch 442,23 USD (0,8%), gestuetzt durch den Q4-FY26-Beat (Adj.-EPS +17%, Umsatz +13%). MA (Mastercard) folgt mit 1,8% Abstand nach starkem Q3 (Adj.-EPS +21%, Umsatz +14%). PLMR haelt den Abstand zum Hoch 174,72 USD konstant bei rund 1,8% nach klarem Q3-Beat (EPS 3,01 vs. 2,55 USD Konsens). REGN bleibt mit 3,4% Abstand fundamental das staerkste Setup (non-GAAP-EPS +70% YoY in Q3), naechster Bericht bestaetigt am 29.01.2027. CSCO wird weiterhin als kuerzlich ausgebrochen gefuehrt: Ausbruch vom 18.12. auf ein neues Allzeithoch (Schlusskurs 130,97 USD, +4,59%), seither nur ein leichter Ruecksetzer ohne Trendbruch. Die breite Markterholung am 23.12. (u.a. Chipwerte, Dow ueber 50.000) ist ein guenstiges Umfeld fuer alle fuenf Positionen, aenderte aber nichts an der roten Marktampel. DATENHINWEIS: Fuer V, MA, PLMR und CSCO liegt weiterhin kein offiziell bestaetigter naechster Berichtstermin vor; diese Felder bleiben weggelassen. Eine unabhaengige Suche nach neuen Ausbruchskandidaten (IBD-50-Listen, Cup-with-Handle-Screens) lieferte am 24.12. keine aktuellen, belastbar datierten Treffer fuer Dezember 2026 -- die Quellen waren ueberwiegend aelter oder ohne Datum, weshalb bewusst keine ungeprueften neuen Namen aufgenommen wurden. ENTFERNT (aus dem Vorlauf, unveraendert bestaetigt): FROG nach Reversal am 22.12. (Abstand zum Pivot auf 6,7% gewachsen), AMGN nach wachsendem Abstand zum Hoch (4,4%), ANET weiterhin zu weit von der 50-Tage-Linie entfernt und von Insider-Verkaeufen belastet.",
   "picks": [],
   "watchlist": [
     {
@@ -14,20 +14,20 @@
       "sector": "Finanzen / Zahlungsverkehr (Kartennetzwerk)",
       "price": 438.72,
       "pattern": "am_pivot",
-      "chart_pattern": "22.12. Schluss 438,72 USD, nur noch 0,8% unter dem Allzeithoch 442,23 USD -- naehester Wert am Pivot im gesamten Pool.",
+      "chart_pattern": "Schluss 438,72 USD (22.12.), nur noch 0,8% unter dem Allzeithoch 442,23 USD -- naechster Wert am Pivot im Pool.",
       "status": "DIREKT AM BREAKOUT-PUNKT -- nur noch 0,8% unter dem Allzeithoch 442,23 USD.",
       "setup": "Q4 FY26: Adj.-EPS 3,48 USD (+17% YoY, Beat), Umsatz 12,1 Mrd. USD (+13%, Beat). FY26 gesamt: Umsatz 46 Mrd. USD (+15%), Adj.-EPS 13,27 USD (+16%).",
       "buy_trigger": "Bei GELB/GRUEN: Kauf bei Ausbruch ueber 442,23 USD mit erhoehtem Volumen; Stop unter 420 USD.",
       "pct_from_ath": 0.79,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Naehester Wert am Pivot im Pool (-0,8%), haelt sich trotz schwachem Gesamtmarkt stabil.",
+      "reason": "KEIN NEUKAUF: Marktampel ROT (kein FTD trotz Erholung am 23.12.). Naehester Wert am Pivot im Pool.",
       "canslim": {
         "C": "Q4 FY26 Adj.-EPS +17% YoY, Umsatz +13% -- klarer Beat.",
         "A": "FY26 gesamt: Umsatz +15% auf 46 Mrd. USD, Adj.-EPS +16% auf 13,27 USD.",
         "N": "Value-Added-Services +31% (Prisma-Zukauf), grenzueberschreitendes Volumen +14%.",
         "S": "SCHWACH -- aktuelle Rueckkaufdaten nicht verifizierbar.",
-        "L": "Nur noch 0,8% unter dem Allzeithoch -- staerkster Wert im Pool.",
-        "I": "TEILWEISE -- KBW warnt, FY27-EPS-Ausblick (niedrige Zweistellig) koennte enttaeuschen.",
-        "M": "NICHT ERFUELLT -- ROT, Tag 5 (22.12.) fiel -0,42% (S&P), kein FTD."
+        "L": "Nur 0,8% unter dem Allzeithoch -- staerkster Wert im Pool.",
+        "I": "TEILWEISE -- KBW warnt, FY27-EPS-Ausblick koennte enttaeuschen.",
+        "M": "NICHT ERFUELLT -- ROT, Tag 6 (23.12.): Erholung (+0,82% S&P), aber kein FTD."
       }
     },
     {
@@ -36,20 +36,20 @@
       "sector": "Finanzen / Zahlungsverkehr (Kartennetzwerk)",
       "price": 669.88,
       "pattern": "kurz_vor_pivot",
-      "chart_pattern": "22.12. Schluss 669,88 USD, 1,8% unter dem 64-Tage-Hoch 682,16 USD vom 09.12.",
+      "chart_pattern": "Schluss 669,88 USD (22.12.), 1,8% unter dem 64-Tage-Hoch 682,16 USD vom 09.12.",
       "status": "KURZ VOR DEM AUSBRUCH -- 1,8% unter dem Hoch 682,16 USD.",
       "setup": "Q3 2026: Adj.-EPS 5,31 USD (+21% YoY, Beat), Umsatz 9,81 Mrd. USD (+14%, Beat). Value-Added-Services +19%, Cross-Border-Volumen +11%.",
       "buy_trigger": "Bei GELB/GRUEN: Kauf bei Ausbruch ueber 682,16 USD mit erhoehtem Volumen; Stop unter 640 USD.",
-      "pct_from_ath": 1.80,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Haelt sich stabil nahe am Hoch trotz laufender Bewertungsdebatte im Zahlungsverkehr.",
+      "pct_from_ath": 1.8,
+      "reason": "KEIN NEUKAUF: Marktampel ROT (kein FTD trotz Erholung am 23.12.). Haelt sich stabil nahe am Hoch.",
       "canslim": {
         "C": "Q3 Adj.-EPS +21% YoY (Beat), Umsatz +14% auf 9,81 Mrd. USD (Beat).",
         "A": "Value-Added-Services +19%, Cross-Border-Volumen +11%, GDV +7%.",
-        "N": "Breite Produktexpansion treibt beschleunigtes, breit abgestuetztes Wachstum.",
+        "N": "Breite Produktexpansion treibt beschleunigtes Wachstum.",
         "S": "SCHWACH -- aktuelle Rueckkaufdaten nicht verifizierbar.",
         "L": "Nur 1,8% unter dem 52-Wochen-Hoch, staerker als der Gesamtmarkt.",
         "I": "Analysten-Kursziel-Schnitt 704,98 USD (Spanne 597-800 USD), ueberwiegend Buy.",
-        "M": "NICHT ERFUELLT -- ROT, Tag 5 (22.12.) fiel -0,42% (S&P), kein FTD."
+        "M": "NICHT ERFUELLT -- ROT, Tag 6 (23.12.): Erholung (+0,82% S&P), aber kein FTD."
       }
     },
     {
@@ -58,20 +58,20 @@
       "sector": "Finanzen / Spezialversicherung (Erdbeben- und Sachversicherung)",
       "price": 171.55,
       "pattern": "kurz_vor_pivot",
-      "chart_pattern": "Enge Flat Base; 22.12. Schluss 171,55 USD, 1,8% unter dem neuen Hoch 174,72 USD.",
+      "chart_pattern": "Enge Flat Base; Schluss 171,55 USD (22.12.), 1,8% unter dem Hoch 174,72 USD.",
       "status": "KURZ VOR DEM AUSBRUCH -- Abstand zum Hoch 174,72 USD bleibt bei rund 1,8%.",
       "setup": "Q3 2026: EPS-Beat 3,01 vs. 2,55 USD Konsens, Umsatz 365,4 vs. 337,6 Mio. USD Konsens. TTM-Umsatz +58,5%, TTM-EPS +24,6%.",
       "buy_trigger": "Kauf bei Ausbruch ueber 174,72 USD mit Volumenanstieg; Stop unter dem Tief der Flat Base (ca. 155 USD).",
       "pct_from_ath": 1.81,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Defensiver Sektor haelt sich gut, Abstand zum Pivot bleibt konstant niedrig.",
+      "reason": "KEIN NEUKAUF: Marktampel ROT (kein FTD trotz Erholung am 23.12.). Abstand zum Pivot bleibt konstant niedrig.",
       "canslim": {
-        "C": "Q3 EPS-Beat 3,01 vs. 2,55 USD Konsens, Umsatz 365,4 vs. 337,6 Mio. USD Konsens.",
+        "C": "Q3 EPS-Beat 3,01 vs. 2,55 USD Konsens, Umsatz 365,4 vs. 337,6 Mio. USD.",
         "A": "TTM-Umsatz +58,5%, TTM-EPS +24,6%.",
         "N": "Wachsendes Programmgeschaeft in Spezialversicherung (Erdbeben/Sach).",
         "S": "SCHWACH -- niedriges Volumen, keine erkennbare Akkumulation.",
-        "L": "Defensiver Sektor, nur noch 1,8% unter dem (neuen) Hoch 174,72 USD.",
+        "L": "Defensiver Sektor, nur noch 1,8% unter dem Hoch 174,72 USD.",
         "I": "Konsens Buy, Kursziel 174,17 USD (KBW 172, Piper/Truist 174-175 USD).",
-        "M": "NICHT ERFUELLT -- ROT, Tag 5 (22.12.) fiel -0,42% (S&P), kein FTD."
+        "M": "NICHT ERFUELLT -- ROT, Tag 6 (23.12.): Erholung (+0,82% S&P), aber kein FTD."
       }
     },
     {
@@ -80,21 +80,21 @@
       "sector": "Biotechnologie / Pharma (Dupixent, Eylea/Eylea HD, Libtayo, Sanofi-Kollaboration)",
       "price": 1032.19,
       "pattern": "kurz_vor_pivot",
-      "chart_pattern": "22.12. Schluss 1.032,19 USD, 3,4% unter dem Hoch 1.068,00 USD (09.12.), seitwaerts konsolidierend.",
+      "chart_pattern": "Schluss 1.032,19 USD (22.12.), 3,4% unter dem Hoch 1.068,00 USD (09.12.), seitwaerts konsolidierend.",
       "status": "KURZ VOR DEM AUSBRUCH -- weiterhin rund 3,4% unter dem Hoch 1.068,00 USD.",
       "setup": "Q3 2026: non-GAAP-EPS +70% YoY, Umsatz +36% YoY (klarer Beat). TTM-Umsatzwachstum 18,6%.",
       "buy_trigger": "Kauf bei erneutem Ausbruch ueber 1.068,00 USD mit Volumen mind. 20% ueber dem 50-Tage-Schnitt; Stop unter der Konsolidierung.",
       "pct_from_ath": 3.35,
       "earnings_date": "2027-01-29",
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Staerkstes fundamentales Setup im Pool, technisch unveraendert seitwaerts konsolidierend.",
+      "reason": "KEIN NEUKAUF: Marktampel ROT (kein FTD trotz Erholung am 23.12.). Staerkstes fundamentales Setup im Pool.",
       "canslim": {
         "C": "Q3 non-GAAP-EPS +70% YoY, Umsatz +36% YoY -- klarer Beat.",
         "A": "TTM-Umsatzwachstum 18,6%, Immunologie-/Onkologie-Pipeline treibt Beschleunigung.",
         "N": "FDA-Zulassung Livsayis, CHMP-Empfehlung Pasatru, Dupixent-Zulassung in Japan.",
         "S": "SCHWACH -- aktuelle Rueckkaufdaten nicht verifizierbar.",
-        "L": "Fuehrender Grossbiotech-Titel, deutlich staerker als der S&P 500 auf Jahressicht.",
+        "L": "Fuehrender Grossbiotech-Titel, deutlich staerker als der S&P 500.",
         "I": "BofA (1.104), Barclays (1.075), Wells Fargo (1.140 USD) zuletzt angehoben.",
-        "M": "NICHT ERFUELLT -- ROT, Tag 5 (22.12.) fiel -0,42% (S&P), kein FTD."
+        "M": "NICHT ERFUELLT -- ROT, Tag 6 (23.12.): Erholung (+0,82% S&P), aber kein FTD."
       }
     },
     {
@@ -103,20 +103,20 @@
       "sector": "Technologie / Networking-Hardware, KI-Infrastruktur, Cybersecurity",
       "price": 130.62,
       "pattern": "ausgebrochen",
-      "chart_pattern": "Ausbruch am 18.12. mit hohem Volumen (84 Mio., +4,59%); 22.12. Schluss 130,62 USD (-0,67%), leichter Ruecksetzer nahe am Allzeithoch 132,36 USD.",
-      "status": "KUERZLICH AUSGEBROCHEN -- Ausbruch vom 18.12. volumenbestaetigt, seither nur leichter Ruecksetzer (-1,3% vom Hoch) ohne Trendbruch.",
+      "chart_pattern": "Ausbruch am 18.12. mit hohem Volumen auf neues Allzeithoch (Schluss 130,97 USD, +4,59%); Schluss 130,62 USD (22.12.), leichter Ruecksetzer ohne Trendbruch.",
+      "status": "KUERZLICH AUSGEBROCHEN -- Ausbruch vom 18.12. volumenbestaetigt, seither nur leichter Ruecksetzer ohne Trendbruch.",
       "setup": "Q1 FY27 (12.11.): Umsatz 18,5 Mrd. USD (+24% YoY), GAAP-EPS +58%, non-GAAP-EPS +40%. FY27-Ausblick angehoben (EPS 5,47-5,53 USD), AI-Infra-Umsatzziel auf 9 Mrd. USD erhoeht.",
       "buy_trigger": "Bei GELB/GRUEN: Nachkauf nur bei erneutem Volumen-Schub ueber 132,36 USD, nicht nach ruhigen Tagen nachjagen; Stop unter 120 USD.",
       "pct_from_ath": 1.31,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Staerkstes technisches Setup im Pool, haelt sich trotz allgemeiner Marktschwaeche nahe am Allzeithoch.",
+      "reason": "KEIN NEUKAUF: Marktampel ROT (kein FTD trotz Erholung am 23.12.). Staerkstes technisches Setup im Pool.",
       "canslim": {
         "C": "Q1 FY27: Umsatz +24% YoY, GAAP-EPS +58%, non-GAAP-EPS +40% -- klarer Beat.",
         "A": "FY27-Ausblick angehoben: EPS-Ziel 5,47-5,53 USD, AI-Infra-Umsatzziel auf 9 Mrd. USD.",
         "N": "Starke Nachfrage nach KI-Netzwerk-Infrastruktur und Cybersecurity treibt Wachstum.",
         "S": "SCHWACH -- aktuelle Rueckkaufdaten nicht verifizierbar.",
-        "L": "Fuenf Tage nahe am Allzeithoch seit dem Ausbruch -- intakte relative Staerke.",
-        "I": "TEILWEISE -- Kursziel-Schnitt rund 129 USD liegt knapp unter dem aktuellen Kurs.",
-        "M": "NICHT ERFUELLT -- ROT, Tag 5 (22.12.) fiel -0,42% (S&P), kein FTD."
+        "L": "Sechs Tage nahe am Allzeithoch seit dem Ausbruch -- intakte relative Staerke.",
+        "I": "TEILWEISE -- Kursziel-Schnitt liegt knapp unter dem aktuellen Kurs.",
+        "M": "NICHT ERFUELLT -- ROT, Tag 6 (23.12.): Erholung (+0,82% S&P), aber kein FTD."
       }
     }
   ],
@@ -133,6 +133,6 @@
       "ticker": "ANET",
       "reason": "Trotz fundamental intaktem Ausbruch weiterhin zu weit von der 50-Tage-Linie entfernt (Chase-Risiko), erhebliche Insider-Verkaeufe -- keine neue, handelbare Basis erkennbar."
     },
-    "GEPRUEFT, WEITERHIN NICHT AUFGENOMMEN: PANW, LSCC, MU sowie die breitere Cybersecurity-Gruppe (CRWD, NET, ZS, FTNT, OKTA, CHKP, S) -- aus dem Vorlauf uebernommen, in diesem Lauf nicht neu verifiziert."
+    "GEPRUEFT, WEITERHIN NICHT AUFGENOMMEN: PANW, LSCC, MU sowie die breitere Cybersecurity-Gruppe (CRWD, NET, ZS, FTNT, OKTA, CHKP, S) -- aus dem Vorlauf uebernommen, am 24.12. (Heiligabend, duenner Handel) nicht neu verifizierbar."
   ]
 }
