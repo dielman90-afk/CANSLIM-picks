@@ -1,173 +1,154 @@
 {
-  "updated": "2026-12-31",
-  "run": 177,
+  "updated": "2027-01-01",
+  "run": 178,
   "market_signal": "ROT",
-  "market_summary": "ROT: S&P -0,84%/Dow -0,98%/Nasdaq -0,83% am 30.12. (3. Verlusttag in Folge) -- Tag 11 ohne FTD seit Rallye-Start 15.12.",
-  "picks_summary": "0 Picks (ROT) -- PLMR/CSCO laufen trotz schwachem Markt auf neue Hochs, CRWD erholt sich nach Zscaler-Deal, V/MA/TKO nahe Pivot.",
-  "market_note": "Letzte Handelssession vor diesem Lauf war Mittwoch, 30.12.2026: S&P 500 -0,84% auf 7.331,44, Dow -0,98% auf 49.962,51, Nasdaq Composite -0,83% auf 24.729,82 -- dritter Verlusttag in Folge nach dem 28. und 29.12., diesmal breit angelegt (rund 86% der S&P-500-Mitglieder im Minus, alle 11 Sektoren schwaecher), angefuehrt von Materials und Chipwerten (Nvidia -2,46%, SMH -1,55%); deutliche Gegenbewegung bei Cybersecurity (CIBR +3,03%, Rubrik +10,2%, SentinelOne +7,7%, CrowdStrike +3,41%). Mit -0,84% und breiter Beteiligung zaehlt die Session als weiterer moeglicher Distributionstag. Der Rallye-Versuch vom 16.12. (Tief 15.12., S&P-Schluss 6.893,46) bleibt formal intakt -- der S&P notiert noch gut 6% darueber -- erreicht am 30.12. aber bereits Handelstag 11 (15./16./17./18./19./22./23./24./28./29./30.12.). Das von IBD bevorzugte Fenster fuer einen Follow-Through-Day (ueblich Tag 4-7, spaetestens bis etwa Tag 10) ist damit ohne Bestaetigung verstrichen, und der dritte Verlusttag in Folge verschlechtert die Ausgangslage weiter. FAZIT: Marktampel bleibt ROT. Der Rallye-Versuch gilt technisch als ausgelaufen, ohne dass es bislang zu einem neuen Korrekturtief kam; es braucht einen frischen, bestaetigten Rallye-Versuch, bevor Neukaeufe infrage kommen.",
-  "picks_note": "0 Picks, da Marktampel ROT jeden Neukauf ausschliesst -- auch technisch reife Setups werden nur beobachtet, nicht gekauft. PLMR (Schluss 178,92 USD) markierte am 30.12. mit 179,26 USD erneut ein 52-Wochen-Hoch und haelt sich trotz drittem Verlusttag des Gesamtmarkts in Folge nahezu auf Rekordniveau. CSCO (Schluss 137,38 USD, +1,80%) sprang intraday bis 140,02 USD auf ein neues 52-Wochen-Hoch, bevor ein Teil der Gewinne wieder abgegeben wurde -- weiterhin die staerkste relative Staerke im Pool, getragen von anhaltender KI-Netzwerk-Nachfrage. V (443,11 USD, -0,85%) und MA (676,52 USD, -0,97%) gaben nach ihren Rekordhochs vom 24.12. im schwachen Gesamtmarkt moderat nach (jetzt 1,2% bzw. 1,4% unter dem Hoch) -- wirkt wie eine normale Verschnaufpause, keine technische Verschlechterung. REGN (1.038,25 USD) entfernte sich weiter vom Pivot 1.068,00 USD (jetzt 2,8% statt zuvor 1,9%) -- relative Staerke laesst sichtbar nach. TKO (224,36 USD, +0,99%) naeherte sich dagegen weiter dem Rekordhoch 227,64 USD an (nur noch 1,4% Abstand, zuvor 2,4%). Neu aufgenommen: CRWD (272,10 USD, +3,41% am 30.12.) -- nach dem Kurseinbruch infolge der Zscaler-Uebernahmeankuendigung (43,9 Mrd. USD, All-Stock) hat die Aktie den Handle-Pivot bei 262,90 USD seit 29.12. bestaetigt ueberschritten und legte am 30.12. im Zuge einer breiten Cybersecurity-Sektorrallye weiter zu; fundamental stark (Q3 FY27: Umsatz +28% YoY, Netto-Neu-ARR +58% YoY, Rekord-Free-Cashflow), das Verwaesserungsrisiko durch die All-Stock-Uebernahme bleibt aber ein klarer Belastungsfaktor. BSVN ENTFERNT: FTNT, PANW, FROG, AMGN, ANET und DIS unveraendert aussortiert (siehe filtered_out, Einschaetzung aus Lauf 176, in diesem Lauf nicht neu mit Live-Kursen geprueft). DATENHINWEIS: Fuer V, MA, PLMR, CSCO, TKO und CRWD liegt weiterhin kein offiziell bestaetigter naechster Berichtstermin vor (nur Analystenschaetzungen); diese Felder bleiben weggelassen. Der REGN-Termin (29.01.2027) gilt als bestaetigt.",
+  "market_summary": "ROT: S&P -0,90%/Dow -0,88%/Nasdaq -0,96% am 31.12. (4. Verlusttag in Folge) -- Tag 12 ohne FTD seit Rallye-Start 15.12.",
+  "picks_summary": "0 Picks (ROT) -- CRWD haelt Pivot trotz Ausverkauf, PLMR/CSCO nahe Hoch; V/MA/TKO ziehen sich zurueck, REGN aus Watchlist entfernt.",
+  "market_note": "Letzte Handelssession vor diesem Lauf war Donnerstag, 31.12.2026 (duenner Feiertagshandel vor dem Neujahrsfeiertag 1.1.2027, an dem die US-Boersen geschlossen sind): S&P 500 -0,90% auf 7.265,61, Dow -0,88% auf 49.520,78, Nasdaq Composite -0,96% auf 24.493,17 -- vierter Verlusttag in Folge nach dem 28./29./30.12., begleitet von einem Sprung der 10-Jahres-Rendite auf 5,21% nach den am 30.12. veroeffentlichten, uneinigen Fed-Sitzungsprotokollen. Zinssensitive/zyklische Sektoren wie Homebuilders (-1,60%), Industrials (-1,49%) und Halbleiter (-1,40%) fuehrten die Verluste an; Oel legte dagegen +5,6% zu (Eskalationssorgen um Iran). Mit -0,90% und breiter Schwaeche zaehlt auch der 31.12. als moeglicher weiterer Distributionstag. Der Rallye-Versuch vom 16.12. (Tief 15.12., S&P-Schluss 6.893,46) bleibt formal intakt -- der S&P notiert noch gut 5,4% darueber -- erreicht aber bereits Handelstag 12 ohne bestaetigten Follow-Through-Day; das von IBD bevorzugte Fenster (Tag 4-7, spaetestens rund Tag 10) ist damit laengst verstrichen, und der vierte Verlusttag in Folge verschlechtert die Ausgangslage weiter. FAZIT: Marktampel bleibt ROT. Der Rallye-Versuch gilt technisch als ausgelaufen, ohne dass es bislang zu einem neuen Korrekturtief kam; es braucht einen frischen, bestaetigten Rallye-Versuch, bevor Neukaeufe infrage kommen.",
+  "picks_note": "0 Picks, da Marktampel ROT jeden Neukauf ausschliesst -- auch technisch reife Setups werden nur beobachtet, nicht gekauft. CRWD (Schluss 269,57 USD, -0,93%) haelt sich trotz des breiten, zinsgetriebenen Ausverkaufs am staerksten und bleibt klar ueber dem Handle-Pivot 262,90 USD -- staerkste relative Staerke im Pool. PLMR (176,75 USD, -1,21%) und CSCO (134,31 USD, -2,23%) bleiben nahe ihren juengsten 52-Wochen-Hochs (1,4% bzw. 4,1% entfernt) trotz eines schwachen Handelstags. V (434,24 USD, -2,00%) und MA (663,60 USD, -1,91%) entfernen sich im zinssensitiven Ausverkauf (10-Jahres-Rendite 5,21%) weiter von ihren Rekordhochs vom 24.12. (jetzt 3,2% bzw. 3,3% statt zuvor rund 1,3%) -- Status von 'kuerzlich ausgebrochen' auf 'kurz vor dem Ausbruch' zurueckgestuft. TKO (220,12 USD, -1,89%) gab nach der Annaeherung der Vortage wieder nach (3,3% statt 1,4% unter dem Rekordhoch) -- ein Ruecksetzer im Rahmen des breiten, zinsgetriebenen Ausverkaufs am duennen Feiertagshandelstag, daher vorerst mit Vorsicht weiterverfolgt statt entfernt. BSVN ENTFERNT: REGN (1.026,73 USD, -1,11%) hat sich in drei aufeinanderfolgenden Sessions (28./30./31.12.) kontinuierlich weiter vom Pivot 1.068,00 USD entfernt (1,9% -> 2,8% -> 4,0%) -- die relative Staerke laesst strukturell, nicht nur an einem einzelnen Handelstag, nach; daher aus der Watchlist entfernt. FTNT, PANW, FROG, AMGN, ANET und DIS bleiben unveraendert aussortiert (Einschaetzung aus Lauf 176, in diesem Lauf nicht neu mit Live-Kursen geprueft); fuer FTNT bestaetigen aktuellere Quellen weiterhin einen deutlichen Bewertungsaufschlag (Forward-KGV ca. 45-53x, Forward-P/S ca. 13x gegenueber Sektor ca. 6x) und damit den ueberdehnten Status. SentinelOne wurde neu geprueft (Q3: Umsatz +22%, non-GAAP-EPS 0,11 USD, aber GAAP weiterhin mit Verlust von -0,12 USD) und mangels durchgaengiger GAAP-Profitabilitaet nicht aufgenommen. DATENHINWEIS: Fuer CRWD, PLMR, CSCO, V, MA und TKO liegt weiterhin kein offiziell bestaetigter naechster Berichtstermin vor (nur Analystenschaetzungen/TBA); diese Felder bleiben weggelassen.",
   "picks": [],
   "watchlist": [
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Technologie / Cybersecurity (Cloud-Endpoint-Schutz, Falcon-Plattform)",
+      "price": 269.57,
+      "pattern": "ausgebrochen",
+      "chart_pattern": "Handle-Pivot 262,90 USD seit 29.12. bestaetigt ueberschritten; haelt sich am 31.12. trotz breitem, zinsgetriebenem Ausverkauf bei 269,57 USD, 2,5% ueber dem Pivot.",
+      "status": "KUERZLICH AUSGEBROCHEN -- haelt sich klar ueber dem Pivot 262,90 USD trotz breitem Ausverkauf am 31.12. (-0,93%), staerkste relative Staerke im Pool.",
+      "setup": "Q3 FY27 (23.11.): Umsatz 1,58 Mrd. USD (+28% YoY, Beat), Netto-Neu-ARR +58% YoY auf 419,2 Mio. USD, Rekord-FCF 474,4 Mio. USD, non-GAAP-EPS 0,34 USD. Gleichzeitig All-Stock-Uebernahme von Zscaler (43,9 Mrd. USD) angekuendigt, Kurs danach -12,7%.",
+      "buy_trigger": "Bei GELB/GRUEN: Nachkauf nur bei erneutem Volumenschub, nicht nach starkem Einzeltag nachjagen; Stop unter dem Pivot 262,90 USD.",
+      "pct_from_ath": 6.07,
+      "reason": "KEIN NEUKAUF: Marktampel ROT. Haelt den Handle-Pivot trotz breitem, zinsgetriebenem Ausverkauf -- bestaetigt die relative Staerke, aber das M&A-Verwaesserungsrisiko bleibt offen.",
+      "canslim": {
+        "C": "Q3 FY27: Umsatz +28% YoY auf 1,58 Mrd. USD, non-GAAP-EPS 0,34 USD -- klarer Beat.",
+        "A": "NICHT ERFUELLT -- All-Stock-Uebernahme von Zscaler (43,9 Mrd. USD) birgt EPS-Verwaesserungsrisiko.",
+        "N": "Groesste Cybersecurity-Uebernahme ueberhaupt (Zscaler) soll Plattform deutlich erweitern.",
+        "S": "SCHWACH -- All-Stock-Deal erhoeht die Aktienzahl erheblich, Verwaesserung noch nicht final bezifferbar.",
+        "L": "Haelt den Handle-Pivot 262,90 USD trotz breitem Marktausverkauf -- staerkste rel. Staerke im Pool.",
+        "I": "Ueberwiegend Buy, viele Kursziele wegen des Zscaler-Deals aktuell in Ueberarbeitung.",
+        "M": "NICHT ERFUELLT -- ROT, Tag 12 ohne FTD seit Rallye-Start 15.12."
+      }
+    },
     {
       "ticker": "PLMR",
       "company": "Palomar Holdings, Inc.",
       "sector": "Finanzen / Spezialversicherung (Erdbeben- und Sachversicherung)",
-      "price": 178.92,
+      "price": 176.75,
       "pattern": "ausgebrochen",
-      "chart_pattern": "Breakout vom 28.12. ueber Pivot 175,51 USD haelt; drittes 52-Wochen-Hoch in Folge (179,26 USD) am 30.12.",
-      "status": "KUERZLICH AUSGEBROCHEN -- drittes 52-Wochen-Hoch in Folge (179,26 USD) trotz drittem Verlusttag des Gesamtmarkts.",
+      "chart_pattern": "Nach drei 52-Wochen-Hochs in Folge (bis 179,26 USD am 30.12.) Ruecksetzer auf 176,75 USD am 31.12., nur 1,4% unter dem Hoch trotz viertem Marktverlusttag in Folge.",
+      "status": "KUERZLICH AUSGEBROCHEN -- nur 1,4% unter dem frischen 52-Wochen-Hoch 179,26 USD trotz breitem Ausverkauf.",
       "setup": "Q3 2026: EPS-Beat 3,01 vs. 2,55 USD Konsens, Umsatz 365,4 vs. 337,6 Mio. USD Konsens. TTM-Umsatz +58,5%, TTM-EPS +24,6%.",
       "buy_trigger": "Bei GELB/GRUEN: Nachkauf bei erneutem Volumenschub ueber 179,26 USD; Stop unter dem alten Pivot 175,51 USD.",
-      "pct_from_ath": 0.19,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Drittes neues Hoch in Folge gegen einen an diesem Tag fallenden Gesamtmarkt.",
+      "pct_from_ath": 1.40,
+      "reason": "KEIN NEUKAUF: Marktampel ROT. Haelt sich trotz viertem Verlusttag des Gesamtmarkts in Folge nur knapp unter dem frischen Hoch.",
       "canslim": {
         "C": "Q3 EPS-Beat 3,01 vs. 2,55 USD Konsens, Umsatz 365,4 vs. 337,6 Mio. USD.",
         "A": "TTM-Umsatz +58,5%, TTM-EPS +24,6%.",
         "N": "Wachsendes Programmgeschaeft in Spezialversicherung (Erdbeben/Sach).",
         "S": "SCHWACH -- Ausbruchsvolumen nicht auffaellig erhoeht, keine klare Akkumulation.",
-        "L": "Drittes 52-Wochen-Hoch in Folge (179,26 USD) trotz schwachem Gesamtmarkt -- staerkstes Setup im Pool.",
+        "L": "Nur 1,4% unter dem frischen 52-Wochen-Hoch trotz breitem Marktausverkauf -- weiterhin starkes Setup.",
         "I": "Konsens Buy, Kursziel ca. 174 USD (KBW 172, Piper/Truist 174-175 USD).",
-        "M": "NICHT ERFUELLT -- ROT, Tag 11 ohne FTD seit Rallye-Start 15.12."
+        "M": "NICHT ERFUELLT -- ROT, Tag 12 ohne FTD seit Rallye-Start 15.12."
       }
     },
     {
       "ticker": "CSCO",
       "company": "Cisco Systems, Inc.",
       "sector": "Technologie / Networking-Hardware, KI-Infrastruktur, Cybersecurity",
-      "price": 137.38,
+      "price": 134.31,
       "pattern": "ausgebrochen",
-      "chart_pattern": "Ausbruch am 18.12. auf neues Allzeithoch; weiteres 52-Wochen-Hoch intraday bei 140,02 USD am 30.12. trotz Tech-Ausverkauf.",
-      "status": "KUERZLICH AUSGEBROCHEN -- neues 52-Wochen-Hoch 140,02 USD intraday am 30.12., Schluss +1,80% trotz Tech-Ausverkauf.",
+      "chart_pattern": "Neues 52-Wochen-Hoch 140,02 USD am 30.12.; Ruecksetzer auf 134,31 USD (-2,23%) am 31.12. im Zuge des zinsgetriebenen Ausverkaufs, 4,1% unter dem Hoch.",
+      "status": "KUERZLICH AUSGEBROCHEN -- 4,1% unter dem frischen 52-Wochen-Hoch, Ruecksetzer im Rahmen des breiten Ausverkaufs.",
       "setup": "Q1 FY27 (12.11.): Umsatz 18,5 Mrd. USD (+24% YoY), GAAP-EPS +58%, non-GAAP-EPS +40%. FY27-Ausblick angehoben (EPS 5,47-5,53 USD), AI-Infra-Umsatzziel auf 9 Mrd. USD erhoeht.",
       "buy_trigger": "Bei GELB/GRUEN: Nachkauf nur bei erneutem Volumen-Schub ueber 140,02 USD, nicht nach ruhigen Tagen nachjagen; Stop unter 125 USD.",
-      "pct_from_ath": 1.89,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Neues 52-Wochen-Hoch trotz breitem Tech-Ausverkauf am 30.12. -- starkes relatives Momentum.",
+      "pct_from_ath": 4.08,
+      "reason": "KEIN NEUKAUF: Marktampel ROT. Ruecksetzer vom frischen Hoch im Rahmen des breiten, zinsgetriebenen Ausverkaufs -- keine eigenstaendige Schwaeche erkennbar.",
       "canslim": {
         "C": "Q1 FY27: Umsatz +24% YoY, GAAP-EPS +58%, non-GAAP-EPS +40% -- klarer Beat.",
         "A": "FY27-Ausblick angehoben: EPS 5,47-5,53 USD, AI-Infra-Ziel 9 Mrd. USD.",
         "N": "Starke KI-Netzwerk- und Cybersecurity-Nachfrage treibt Wachstum.",
         "S": "SCHWACH -- aktuelle Rueckkaufdaten nicht verifizierbar.",
-        "L": "Neues 52-Wochen-Hoch 140,02 USD intraday am 30.12. trotz schwachem Chip-/Tech-Sektor.",
+        "L": "SCHWACH -- 4,1% unter dem frischen 52-Wochen-Hoch nach breitem, zinsgetriebenem Ausverkauf am 31.12.",
         "I": "TEILWEISE -- nach ca. +73% in 2026 bereits ueber dem Analysten-Kursziel-Schnitt.",
-        "M": "NICHT ERFUELLT -- ROT, Tag 11 ohne FTD seit Rallye-Start 15.12."
+        "M": "NICHT ERFUELLT -- ROT, Tag 12 ohne FTD seit Rallye-Start 15.12."
       }
     },
     {
       "ticker": "V",
       "company": "Visa Inc.",
       "sector": "Finanzen / Zahlungsverkehr (Kartennetzwerk)",
-      "price": 443.11,
-      "pattern": "ausgebrochen",
-      "chart_pattern": "Rekordhoch 448,63 USD am 24.12.; Schluss 443,11 USD (30.12.), 1,23% darunter nach drittem Marktverlusttag in Folge.",
-      "status": "KUERZLICH AUSGEBROCHEN -- haelt sich 1,2% unter dem Rekordhoch vom 24.12.",
+      "price": 434.24,
+      "pattern": "kurz_vor_pivot",
+      "chart_pattern": "Rekordhoch 448,63 USD am 24.12.; zieht sich im zinsgetriebenen Ausverkauf weiter zurueck auf 434,24 USD (31.12., -2,00%), jetzt 3,2% unter dem Hoch (zuvor 1,2%).",
+      "status": "KURZ VOR DEM AUSBRUCH -- Abstand zum Rekordhoch auf 3,2% gewachsen, Status von 'kuerzlich ausgebrochen' zurueckgestuft.",
       "setup": "Q4 FY26: Adj.-EPS 3,48 USD (+17% YoY, Beat), Umsatz 12,1 Mrd. USD (+13%, Beat). FY26 gesamt: Umsatz 46 Mrd. USD (+15%), Adj.-EPS 13,27 USD (+16%).",
-      "buy_trigger": "Bei GELB/GRUEN: Nachkauf bei neuem Volumenschub ueber 448,63 USD; Stop unter 420 USD.",
-      "pct_from_ath": 1.23,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Moderate, unauffaellige Verschnaufpause nach Rekordhoch, keine technische Verschlechterung.",
+      "buy_trigger": "Kauf bei Ausbruch ueber 448,63 USD mit Volumen mind. 20% ueber dem 50-Tage-Schnitt; Stop unter 420 USD.",
+      "pct_from_ath": 3.21,
+      "reason": "KEIN NEUKAUF: Marktampel ROT. Abstand zum Rekordhoch im zinssensitiven Ausverkauf (10-Jahres-Rendite 5,21%) auf 3,2% gewachsen -- Pivot nicht mehr in unmittelbarer Reichweite.",
       "canslim": {
         "C": "Q4 FY26 Adj.-EPS +17% YoY, Umsatz +13% -- klarer Beat.",
         "A": "FY26: Umsatz +15% auf 46 Mrd. USD, Adj.-EPS +16% auf 13,27 USD.",
         "N": "Value-Added-Services +31% (Prisma-Zukauf), Cross-Border +14%.",
         "S": "SCHWACH -- aktuelle Rueckkaufdaten nicht verifizierbar.",
-        "L": "1,2% unter dem Rekordhoch vom 24.12. -- Ruecksetzer im Rahmen der breiten Marktschwaeche.",
+        "L": "SCHWACH -- Abstand zum Rekordhoch von 1,2% auf 3,2% gewachsen, zinssensitiver Ruecksetzer.",
         "I": "TEILWEISE -- KGV ca. 39x nach der Rally, kaum Spielraum mehr.",
-        "M": "NICHT ERFUELLT -- ROT, Tag 11 ohne FTD seit Rallye-Start 15.12."
+        "M": "NICHT ERFUELLT -- ROT, Tag 12 ohne FTD seit Rallye-Start 15.12."
       }
     },
     {
       "ticker": "MA",
       "company": "Mastercard Incorporated",
       "sector": "Finanzen / Zahlungsverkehr (Kartennetzwerk)",
-      "price": 676.52,
-      "pattern": "ausgebrochen",
-      "chart_pattern": "Rekordhoch 686,00 USD am 24.12.; Schluss 676,52 USD (30.12.), 1,38% darunter nach drittem Marktverlusttag in Folge.",
-      "status": "KUERZLICH AUSGEBROCHEN -- haelt sich 1,4% unter dem Rekordhoch vom 24.12.",
+      "price": 663.60,
+      "pattern": "kurz_vor_pivot",
+      "chart_pattern": "Rekordhoch 686,00 USD am 24.12.; zieht sich im zinsgetriebenen Ausverkauf weiter zurueck auf 663,60 USD (31.12., -1,91%), jetzt 3,3% unter dem Hoch (zuvor 1,4%).",
+      "status": "KURZ VOR DEM AUSBRUCH -- Abstand zum Rekordhoch auf 3,3% gewachsen, Status von 'kuerzlich ausgebrochen' zurueckgestuft.",
       "setup": "Q3 2026: Adj.-EPS 5,31 USD (+21% YoY, Beat), Umsatz 9,81 Mrd. USD (+14%, Beat). Value-Added-Services +19%, Cross-Border-Volumen +11%.",
-      "buy_trigger": "Bei GELB/GRUEN: Nachkauf bei neuem Volumenschub ueber 686,00 USD; Stop unter 640 USD.",
-      "pct_from_ath": 1.38,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Moderate, unauffaellige Verschnaufpause nach Rekordhoch, keine technische Verschlechterung.",
+      "buy_trigger": "Kauf bei Ausbruch ueber 686,00 USD mit Volumen mind. 20% ueber dem 50-Tage-Schnitt; Stop unter 640 USD.",
+      "pct_from_ath": 3.27,
+      "reason": "KEIN NEUKAUF: Marktampel ROT. Abstand zum Rekordhoch im zinssensitiven Ausverkauf weiter auf 3,3% gewachsen -- Pivot nicht mehr in unmittelbarer Reichweite.",
       "canslim": {
         "C": "Q3 Adj.-EPS +21% YoY (Beat), Umsatz +14% auf 9,81 Mrd. USD (Beat).",
         "A": "Value-Added-Services +19%, Cross-Border-Volumen +11%, GDV +7%.",
         "N": "Breite Produktexpansion treibt beschleunigtes Wachstum.",
         "S": "SCHWACH -- aktuelle Rueckkaufdaten nicht verifizierbar.",
-        "L": "1,4% unter dem Rekordhoch vom 24.12. -- Ruecksetzer im Rahmen der breiten Marktschwaeche.",
+        "L": "SCHWACH -- Abstand zum Rekordhoch von 1,4% auf 3,3% gewachsen, zinssensitiver Ruecksetzer.",
         "I": "Kursziel-Schnitt ca. 730 USD, ueberwiegend Buy, KGV ca. 39x.",
-        "M": "NICHT ERFUELLT -- ROT, Tag 11 ohne FTD seit Rallye-Start 15.12."
-      }
-    },
-    {
-      "ticker": "REGN",
-      "company": "Regeneron Pharmaceuticals, Inc.",
-      "sector": "Biotechnologie / Pharma (Dupixent, Eylea/Eylea HD, Libtayo, Sanofi-Kollaboration)",
-      "price": 1038.25,
-      "pattern": "kurz_vor_pivot",
-      "chart_pattern": "Schluss 1.038,25 USD (30.12.), 2,78% unter dem Pivot 1.068,00 USD -- Abstand seit 28.12. wieder von 1,9% auf 2,8% gewachsen.",
-      "status": "KURZ VOR DEM AUSBRUCH -- Abstand zum Pivot 1.068,00 USD zuletzt wieder auf 2,8% gewachsen.",
-      "setup": "Q3 2026: non-GAAP-EPS +70% YoY, Umsatz +36% YoY (klarer Beat). TTM-Umsatzwachstum 18,6%.",
-      "buy_trigger": "Kauf bei Ausbruch ueber 1.068,00 USD mit Volumen mind. 20% ueber dem 50-Tage-Schnitt; Stop unter der Konsolidierung.",
-      "pct_from_ath": 2.78,
-      "earnings_date": "2027-01-29",
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Relative Staerke laesst zuletzt wieder nach, Pivot weiterhin nicht erreicht.",
-      "canslim": {
-        "C": "Q3 non-GAAP-EPS +70% YoY, Umsatz +36% YoY -- klarer Beat.",
-        "A": "TTM-Umsatzwachstum 18,6%, Immunologie-/Onkologie-Pipeline treibt Beschleunigung.",
-        "N": "Dupixent-Zulassung in Japan fuer Kinder mit CSU (18.12.), CHMP-Empfehlung Pasatru.",
-        "S": "SCHWACH -- aktuelle Rueckkaufdaten nicht verifizierbar.",
-        "L": "SCHWACH -- Abstand zum Pivot von 1,9% auf 2,8% gewachsen, relative Staerke laesst nach.",
-        "I": "BofA (1.104), Barclays (1.075), Wells Fargo (1.140 USD) zuletzt angehoben.",
-        "M": "NICHT ERFUELLT -- ROT, Tag 11 ohne FTD seit Rallye-Start 15.12."
+        "M": "NICHT ERFUELLT -- ROT, Tag 12 ohne FTD seit Rallye-Start 15.12."
       }
     },
     {
       "ticker": "TKO",
       "company": "TKO Group Holdings, Inc.",
       "sector": "Medien / Sport-Entertainment (UFC, WWE)",
-      "price": 224.36,
+      "price": 220.12,
       "pattern": "kurz_vor_pivot",
-      "chart_pattern": "Rekordhoch 227,64 USD am 24.12.; Schluss 224,36 USD (30.12., +0,99%), Abstand auf 1,4% verringert (zuvor 2,4%).",
-      "status": "KURZ VOR DEM AUSBRUCH -- nur noch 1,4% unter dem Rekordhoch vom 24.12., Abstand verringert sich weiter.",
+      "chart_pattern": "Rekordhoch 227,64 USD am 24.12.; Ruecksetzer auf 220,12 USD (31.12., -1,89%) im breiten Ausverkauf, Abstand wieder auf 3,3% gewachsen (zuvor 1,4%).",
+      "status": "KURZ VOR DEM AUSBRUCH -- Abstand zum Rekordhoch nach starker Annaeherung wieder auf 3,3% gewachsen, mit Vorsicht weiterbeobachten.",
       "setup": "Q3 2026: EPS 1,33 USD vs. 0,47 USD im Vorjahr (+183%), Umsatz 1,36 Mrd. USD (+21% YoY, knapp unter Konsens).",
       "buy_trigger": "Bei GELB/GRUEN: Kauf bei Ausbruch ueber 227,64 USD mit erhoehtem Volumen; Stop unter der Dezember-Konsolidierung bei ca. 208-212 USD.",
-      "pct_from_ath": 1.44,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Starkes Gewinnwachstum, Abstand zum Rekordhoch verringert sich trotz schwachem Gesamtmarkt weiter.",
+      "pct_from_ath": 3.30,
+      "reason": "KEIN NEUKAUF: Marktampel ROT. Nach mehrtaegiger Annaeherung am 31.12. im Rahmen des breiten, zinsgetriebenen Ausverkaufs wieder zurueckgefallen -- Setup vorerst mit Vorsicht statt entfernt weiterverfolgt.",
       "canslim": {
         "C": "Q3 EPS +183% YoY (1,33 vs. 0,47 USD), Umsatz +21% YoY auf 1,36 Mrd. USD.",
         "A": "Mehrjahresbeschleunigung durch neuen, deutlich hoeheren UFC-Medienrechtevertrag.",
         "N": "Neuer UFC-Medienvertrag treibt mehrere Kurszielanhebungen (u. a. Morgan Stanley auf 255 USD).",
         "S": "SCHWACH -- RSI weiterhin erhoeht, Aktie nach starkem Lauf technisch etwas angespannt.",
-        "L": "Abstand zum Rekordhoch auf 1,4% verringert (zuvor 2,4%), trotz drittem Verlusttag des Marktes.",
+        "L": "SCHWACH -- Abstand zum Rekordhoch nach Annaeherung (2,4% -> 1,4%) am 31.12. wieder auf 3,3% gewachsen.",
         "I": "Ueberwiegend Buy, Kursziel-Schnitt ca. 234 USD (Spanne 208-255 USD, rund 22 Analysten).",
-        "M": "NICHT ERFUELLT -- ROT, Tag 11 ohne FTD seit Rallye-Start 15.12."
-      }
-    },
-    {
-      "ticker": "CRWD",
-      "company": "CrowdStrike Holdings, Inc.",
-      "sector": "Technologie / Cybersecurity (Cloud-Endpoint-Schutz, Falcon-Plattform)",
-      "price": 272.10,
-      "pattern": "ausgebrochen",
-      "chart_pattern": "Handle-Pivot 262,90 USD seit 29.12. bestaetigt ueberschritten; +3,41% am 30.12. auf 272,10 USD im Zuge einer breiten Cybersecurity-Rallye.",
-      "status": "KUERZLICH AUSGEBROCHEN -- Handle-Pivot 262,90 USD seit 29.12. ueberschritten, +3,41% am 30.12.",
-      "setup": "Q3 FY27 (23.11.): Umsatz 1,58 Mrd. USD (+28% YoY, Beat), Netto-Neu-ARR +58% YoY auf 419,2 Mio. USD, Rekord-FCF 474,4 Mio. USD, non-GAAP-EPS 0,34 USD. Gleichzeitig All-Stock-Uebernahme von Zscaler (43,9 Mrd. USD) angekuendigt, Kurs danach -12,7%.",
-      "buy_trigger": "Bei GELB/GRUEN: Nachkauf nur bei erneutem Volumenschub, nicht nach starkem Einzeltag nachjagen; Stop unter dem Pivot 262,90 USD.",
-      "pct_from_ath": 5.19,
-      "reason": "KEIN NEUKAUF: Marktampel ROT. Handle-Pivot nach dem Zscaler-Kurseinbruch bestaetigt ueberschritten, aber M&A-Verwaesserungsrisiko bleibt offen.",
-      "canslim": {
-        "C": "Q3 FY27: Umsatz +28% YoY auf 1,58 Mrd. USD, non-GAAP-EPS 0,34 USD -- klarer Beat.",
-        "A": "NICHT ERFUELLT -- All-Stock-Uebernahme von Zscaler (43,9 Mrd. USD) birgt deutliches EPS-Verwaesserungsrisiko.",
-        "N": "Groesste Cybersecurity-Uebernahme ueberhaupt (Zscaler) soll Plattform deutlich erweitern.",
-        "S": "SCHWACH -- All-Stock-Deal erhoeht die Aktienzahl erheblich, Verwaesserung noch nicht final bezifferbar.",
-        "L": "Handle-Pivot 262,90 USD seit 29.12. ueberschritten, +3,41% am 30.12. im Zuge einer breiten Cybersecurity-Rallye.",
-        "I": "Ueberwiegend Buy, Kursziele vieler Analysten wegen des Zscaler-Deals aktuell in Ueberarbeitung.",
-        "M": "NICHT ERFUELLT -- ROT, Tag 11 ohne FTD seit Rallye-Start 15.12."
+        "M": "NICHT ERFUELLT -- ROT, Tag 12 ohne FTD seit Rallye-Start 15.12."
       }
     }
   ],
   "filtered_out": [
     {
+      "ticker": "REGN",
+      "reason": "In drei aufeinanderfolgenden Sessions (28./30./31.12.) kontinuierlich weiter vom Pivot 1.068,00 USD entfernt (1,9% -> 2,8% -> 4,0%), Schluss 31.12. bei 1.026,73 USD (-1,11%) -- relative Staerke laesst strukturell nach, daher aus der Watchlist entfernt."
+    },
+    {
       "ticker": "FTNT",
-      "reason": "Weiterhin deutlich ueberdehnt: rund +58% im letzten Monat und +145% im letzten Jahr, Forward-KGV weiterhin sehr hoch (ca. 54-60x) -- zu weit vom letzten soliden Pivot entfernt fuer einen Neueinstieg. (Einschaetzung aus Lauf 176, in diesem Lauf nicht mit neuen Live-Kursen geprueft.)"
+      "reason": "Weiterhin deutlich ueberdehnt: Forward-KGV weiterhin sehr hoch (ca. 45-60x je nach Quelle, Forward-P/S ca. 13x gegenueber Sektor ca. 6x) -- zu weit vom letzten soliden Pivot entfernt und bewertungsseitig zu teuer fuer einen Neueinstieg."
     },
     {
       "ticker": "PANW",
@@ -188,6 +169,10 @@
     {
       "ticker": "DIS",
       "reason": "Kurs nahe Rekordhoch, aber TTM-EPS -17,8% YoY -- verfehlt die CANSLIM-Kriterien C und A klar trotz guter Kursstaerke. (Einschaetzung aus Lauf 176, in diesem Lauf nicht mit neuen Live-Kursen geprueft.)"
+    },
+    {
+      "ticker": "S",
+      "reason": "SentinelOne neu geprueft: Q3 FY27 mit starkem Umsatzwachstum (+22%) und steigender non-GAAP-Marge, aber weiterhin GAAP-Verlust (-0,12 USD je Aktie) -- mangels durchgaengiger GAAP-Profitabilitaet (Kriterium C/A) nicht aufgenommen."
     }
   ]
 }
